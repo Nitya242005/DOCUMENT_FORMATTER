@@ -1,0 +1,2714 @@
+[
+  {
+    "label": "Small PDF: one black-and-white page",
+    "count": 1,
+    "size": 9113,
+    "sameSize": true,
+    "worst": {
+      "dot": 0,
+      "tone": 0,
+      "detail": 1,
+      "psnr": 99
+    },
+    "exact": 0,
+    "versions": [
+      {
+        "letter": "A",
+        "label": "Original quality",
+        "size": 60504
+      },
+      {
+        "letter": "B",
+        "label": "Lossless optimized",
+        "size": 9113
+      }
+    ],
+    "target": 50000000,
+    "input": 60504,
+    "before": 60504,
+    "estimated": 9162,
+    "lossless": 9113,
+    "final": 9113,
+    "met": true,
+    "pageCount": 0,
+    "shared": 0,
+    "dropped": 1,
+    "attempts": [
+      {
+        "id": "lossless",
+        "label": "Lossless: the same pixels, stored better",
+        "size": 9113,
+        "changed": 1,
+        "refused": 0,
+        "estimated": false
+      }
+    ],
+    "pages": [
+      {
+        "page": 1,
+        "before": 59508,
+        "after": 8166,
+        "share": 1,
+        "bitsPerPixel": 0.03,
+        "depth": {
+          "before": 8,
+          "after": 1
+        },
+        "used": {
+          "colour": "Black and white",
+          "tones": 2
+        },
+        "width": 1240,
+        "height": 1754,
+        "dpi": 150,
+        "colour": "Black and white",
+        "stored": "Flate",
+        "method": "JBIG2, every pixel exact",
+        "lossless": true,
+        "check": null,
+        "refused": null
+      }
+    ],
+    "check": {
+      "pages": 1,
+      "unread": [],
+      "dot": 0,
+      "tone": 0,
+      "detail": 1,
+      "peak": 0
+    },
+    "note": null,
+    "analysis": {
+      "gap": 0,
+      "imageShare": 0.9835382784609282,
+      "lossyShare": 0,
+      "needed": 0,
+      "realistic": false,
+      "largest": [
+        {
+          "page": 1,
+          "size": 8166,
+          "share": 1
+        }
+      ]
+    },
+    "status": "lossless",
+    "seconds": 1.3,
+    "peakMemory": 199172096
+  },
+  {
+    "label": "Fax-coded (CCITT) scan, 2 pages",
+    "count": 2,
+    "size": 27003,
+    "sameSize": true,
+    "worst": {
+      "dot": 0,
+      "tone": 0,
+      "detail": 1,
+      "psnr": 99
+    },
+    "exact": 0,
+    "versions": [
+      {
+        "letter": "A",
+        "label": "Original quality",
+        "size": 41348
+      },
+      {
+        "letter": "B",
+        "label": "Lossless optimized",
+        "size": 27003
+      }
+    ],
+    "target": 50000000,
+    "input": 41348,
+    "before": 41348,
+    "estimated": 27159,
+    "lossless": 27003,
+    "final": 27003,
+    "met": true,
+    "pageCount": 0,
+    "shared": 0,
+    "dropped": 1,
+    "attempts": [
+      {
+        "id": "lossless",
+        "label": "Lossless: the same pixels, stored better",
+        "size": 27003,
+        "changed": 2,
+        "refused": 0,
+        "estimated": false
+      }
+    ],
+    "pages": [
+      {
+        "page": 1,
+        "before": 26285,
+        "after": 17557,
+        "share": 0.6825409166893441,
+        "bitsPerPixel": 0.02,
+        "depth": {
+          "before": 1,
+          "after": 1
+        },
+        "used": {
+          "colour": "Black and white",
+          "tones": 2
+        },
+        "width": 2480,
+        "height": 3508,
+        "dpi": 300,
+        "colour": "Black and white",
+        "stored": "CCITT fax",
+        "method": "JBIG2, every pixel exact",
+        "lossless": true,
+        "check": null,
+        "refused": null
+      },
+      {
+        "page": 2,
+        "before": 13627,
+        "after": 8166,
+        "share": 0.3174590833106558,
+        "bitsPerPixel": 0.03,
+        "depth": {
+          "before": 1,
+          "after": 1
+        },
+        "used": {
+          "colour": "Black and white",
+          "tones": 2
+        },
+        "width": 1240,
+        "height": 1754,
+        "dpi": 150,
+        "colour": "Black and white",
+        "stored": "CCITT fax",
+        "method": "JBIG2, every pixel exact",
+        "lossless": true,
+        "check": null,
+        "refused": null
+      }
+    ],
+    "check": {
+      "pages": 2,
+      "unread": [],
+      "dot": 0,
+      "tone": 0,
+      "detail": 1,
+      "peak": 0
+    },
+    "note": null,
+    "analysis": {
+      "gap": 0,
+      "imageShare": 0.9652703879268647,
+      "lossyShare": 0,
+      "needed": 0,
+      "realistic": false,
+      "largest": [
+        {
+          "page": 1,
+          "size": 17557,
+          "share": 0.6825409166893441
+        },
+        {
+          "page": 2,
+          "size": 8166,
+          "share": 0.3174590833106558
+        }
+      ]
+    },
+    "status": "lossless",
+    "seconds": 0.94,
+    "peakMemory": 355373056
+  },
+  {
+    "label": "Text as text, no images, turned page",
+    "count": 2,
+    "size": 1110,
+    "sameSize": true,
+    "worst": {
+      "dot": 0,
+      "tone": 0,
+      "detail": 1,
+      "psnr": 99
+    },
+    "exact": null,
+    "versions": [
+      {
+        "letter": "A",
+        "label": "Original quality",
+        "size": 1110
+      }
+    ],
+    "target": 50000000,
+    "input": 1110,
+    "before": 1110,
+    "estimated": 1110,
+    "lossless": 1110,
+    "final": 1110,
+    "met": true,
+    "pageCount": 0,
+    "shared": 0,
+    "dropped": 0,
+    "attempts": [
+      {
+        "id": "lossless",
+        "label": "Lossless: the same pixels, stored better",
+        "size": 1110,
+        "changed": 0,
+        "refused": 0,
+        "estimated": false
+      }
+    ],
+    "pages": [
+      {
+        "page": 1,
+        "before": 0,
+        "after": 0,
+        "share": 0,
+        "bitsPerPixel": null,
+        "depth": null,
+        "used": null,
+        "width": null,
+        "height": null,
+        "dpi": null,
+        "colour": "Text and drawings",
+        "stored": null,
+        "method": "Unchanged",
+        "lossless": true,
+        "check": null,
+        "refused": null
+      },
+      {
+        "page": 2,
+        "before": 0,
+        "after": 0,
+        "share": 0,
+        "bitsPerPixel": null,
+        "depth": null,
+        "used": null,
+        "width": null,
+        "height": null,
+        "dpi": null,
+        "colour": "Text and drawings",
+        "stored": null,
+        "method": "Unchanged",
+        "lossless": true,
+        "check": null,
+        "refused": null
+      }
+    ],
+    "check": {
+      "pages": 0,
+      "unread": [],
+      "dot": 0,
+      "tone": 0,
+      "detail": 1,
+      "peak": 0
+    },
+    "note": null,
+    "analysis": {
+      "gap": 0,
+      "imageShare": 0,
+      "lossyShare": 0,
+      "needed": 0,
+      "realistic": false,
+      "largest": [
+        {
+          "page": 1,
+          "size": 0,
+          "share": 0
+        },
+        {
+          "page": 2,
+          "size": 0,
+          "share": 0
+        }
+      ]
+    },
+    "status": "lossless",
+    "seconds": 0.007,
+    "peakMemory": 394457088
+  },
+  {
+    "label": "Mixed: 150, 300 and 600 dpi; grey, picture, colour",
+    "count": 4,
+    "size": 1449273,
+    "sameSize": true,
+    "worst": {
+      "dot": 0,
+      "tone": 0,
+      "detail": 1,
+      "psnr": 99
+    },
+    "exact": 0,
+    "versions": [
+      {
+        "letter": "A",
+        "label": "Original quality",
+        "size": 2125852
+      },
+      {
+        "letter": "B",
+        "label": "Lossless optimized",
+        "size": 1449273
+      }
+    ],
+    "target": 50000000,
+    "input": 2125852,
+    "before": 2125852,
+    "estimated": 1449015,
+    "lossless": 1449273,
+    "final": 1449273,
+    "met": true,
+    "pageCount": 0,
+    "shared": 0,
+    "dropped": 1,
+    "attempts": [
+      {
+        "id": "lossless",
+        "label": "Lossless: the same pixels, stored better",
+        "size": 1449273,
+        "changed": 4,
+        "refused": 0,
+        "estimated": false
+      }
+    ],
+    "pages": [
+      {
+        "page": 1,
+        "before": 130963,
+        "after": 111783,
+        "share": 0.07725102107103614,
+        "bitsPerPixel": 0.41,
+        "depth": {
+          "before": 8,
+          "after": 8
+        },
+        "used": {
+          "colour": "Grey",
+          "tones": 225
+        },
+        "width": 1240,
+        "height": 1754,
+        "dpi": 150,
+        "colour": "Grey",
+        "stored": "Flate",
+        "method": "Flate, grey",
+        "lossless": true,
+        "check": null,
+        "refused": null
+      },
+      {
+        "page": 2,
+        "before": 733956,
+        "after": 515378,
+        "share": 0.35616754549035595,
+        "bitsPerPixel": 0.47,
+        "depth": {
+          "before": 8,
+          "after": 8
+        },
+        "used": {
+          "colour": "Grey",
+          "tones": 225
+        },
+        "width": 2480,
+        "height": 3508,
+        "dpi": 300,
+        "colour": "Grey",
+        "stored": "Flate",
+        "method": "Flate, grey",
+        "lossless": true,
+        "check": null,
+        "refused": null
+      },
+      {
+        "page": 3,
+        "before": 450697,
+        "after": 309671,
+        "share": 0.21400750513127068,
+        "bitsPerPixel": 1.14,
+        "depth": {
+          "before": 24,
+          "after": 24
+        },
+        "used": {
+          "colour": "Colour",
+          "tones": null
+        },
+        "width": 1240,
+        "height": 1754,
+        "dpi": 150,
+        "colour": "Colour",
+        "stored": "Flate",
+        "method": "Flate, colour",
+        "lossless": true,
+        "check": null,
+        "refused": null
+      },
+      {
+        "page": 4,
+        "before": 808231,
+        "after": 510178,
+        "share": 0.3525739283073372,
+        "bitsPerPixel": 0.12,
+        "depth": {
+          "before": 8,
+          "after": 8
+        },
+        "used": {
+          "colour": "Grey",
+          "tones": 225
+        },
+        "width": 4960,
+        "height": 7016,
+        "dpi": 600,
+        "colour": "Grey",
+        "stored": "Flate",
+        "method": "Flate, grey",
+        "lossless": true,
+        "check": null,
+        "refused": null
+      }
+    ],
+    "check": {
+      "pages": 4,
+      "unread": [],
+      "dot": 0,
+      "tone": 0,
+      "detail": 1,
+      "peak": 0
+    },
+    "note": null,
+    "analysis": {
+      "gap": 0,
+      "imageShare": 0.9990568487364125,
+      "lossyShare": 0,
+      "needed": 0,
+      "realistic": false,
+      "largest": [
+        {
+          "page": 2,
+          "size": 515378,
+          "share": 0.35616754549035595
+        },
+        {
+          "page": 4,
+          "size": 510178,
+          "share": 0.3525739283073372
+        },
+        {
+          "page": 3,
+          "size": 309671,
+          "share": 0.21400750513127068
+        },
+        {
+          "page": 1,
+          "size": 111783,
+          "share": 0.07725102107103614
+        }
+      ]
+    },
+    "status": "lossless",
+    "seconds": 5.919,
+    "peakMemory": 1015500800
+  },
+  {
+    "label": "Over 50 MB: 600 dpi black-and-white, saved in colour",
+    "count": 1,
+    "size": 33912,
+    "sameSize": true,
+    "worst": {
+      "dot": 0,
+      "tone": 0,
+      "detail": 1,
+      "psnr": 99
+    },
+    "exact": 0,
+    "versions": [
+      {
+        "letter": "A",
+        "label": "Original quality",
+        "size": 104399067
+      },
+      {
+        "letter": "B",
+        "label": "Lossless optimized",
+        "size": 33912
+      }
+    ],
+    "target": 50000000,
+    "input": 104399067,
+    "before": 104399067,
+    "estimated": 33949,
+    "lossless": 33912,
+    "final": 33912,
+    "met": true,
+    "pageCount": 0,
+    "shared": 0,
+    "dropped": 1,
+    "attempts": [
+      {
+        "id": "lossless",
+        "label": "Lossless: the same pixels, stored better",
+        "size": 33912,
+        "changed": 1,
+        "refused": 0,
+        "estimated": false
+      }
+    ],
+    "pages": [
+      {
+        "page": 1,
+        "before": 104398080,
+        "after": 32962,
+        "share": 1,
+        "bitsPerPixel": 0.01,
+        "depth": {
+          "before": 24,
+          "after": 1
+        },
+        "used": {
+          "colour": "Black and white",
+          "tones": 2
+        },
+        "width": 4960,
+        "height": 7016,
+        "dpi": 600,
+        "colour": "Black and white",
+        "stored": "Uncompressed",
+        "method": "JBIG2, every pixel exact",
+        "lossless": true,
+        "check": null,
+        "refused": null
+      }
+    ],
+    "check": {
+      "pages": 1,
+      "unread": [],
+      "dot": 0,
+      "tone": 0,
+      "detail": 1,
+      "peak": 0
+    },
+    "note": null,
+    "analysis": {
+      "gap": 0,
+      "imageShare": 0.9999905458925222,
+      "lossyShare": 0,
+      "needed": 0,
+      "realistic": false,
+      "largest": [
+        {
+          "page": 1,
+          "size": 32962,
+          "share": 1
+        }
+      ]
+    },
+    "status": "lossless",
+    "seconds": 4.028,
+    "peakMemory": 1057755136
+  },
+  {
+    "label": "Over 50 MB: grey 300 dpi scans on grainy paper, 13 pages",
+    "count": 13,
+    "size": 45215528,
+    "sameSize": true,
+    "worst": {
+      "dot": 3.3,
+      "tone": 0.44,
+      "detail": 0.9751,
+      "psnr": 42.9
+    },
+    "exact": 0,
+    "versions": [
+      {
+        "letter": "A",
+        "label": "Original quality",
+        "size": 77418416
+      },
+      {
+        "letter": "B",
+        "label": "Lossless optimized",
+        "size": 76952084
+      },
+      {
+        "letter": "C",
+        "label": "Quality-controlled compressed",
+        "size": 45215528
+      }
+    ],
+    "target": 50000000,
+    "input": 77418416,
+    "before": 77418416,
+    "estimated": 76951140,
+    "lossless": 76952084,
+    "final": 45215528,
+    "met": true,
+    "pageCount": 0,
+    "shared": 0,
+    "dropped": 1,
+    "attempts": [
+      {
+        "id": "lossless",
+        "label": "Lossless: the same pixels, stored better",
+        "size": 76952084,
+        "changed": 13,
+        "refused": 0,
+        "estimated": false
+      },
+      {
+        "id": "fine",
+        "label": "64 grey tones, or JPEG at quality 95",
+        "size": 45215528,
+        "changed": 13,
+        "refused": 0,
+        "estimated": false
+      }
+    ],
+    "pages": [
+      {
+        "page": 1,
+        "before": 5954876,
+        "after": 3477641,
+        "share": 0.07692095012355846,
+        "bitsPerPixel": 3.2,
+        "depth": {
+          "before": 8,
+          "after": 8
+        },
+        "used": {
+          "colour": "Grey",
+          "tones": 256
+        },
+        "width": 2480,
+        "height": 3508,
+        "dpi": 300,
+        "colour": "Grey",
+        "stored": "Flate",
+        "method": "JPEG, quality 95",
+        "lossless": false,
+        "check": {
+          "dot": 4.8,
+          "tone": 0.31,
+          "detail": 0.9391,
+          "psnr": 36.8,
+          "peak": 41,
+          "pass": true,
+          "reasons": []
+        },
+        "refused": null
+      },
+      {
+        "page": 2,
+        "before": 5954877,
+        "after": 3477763,
+        "share": 0.07692364860678749,
+        "bitsPerPixel": 3.2,
+        "depth": {
+          "before": 8,
+          "after": 8
+        },
+        "used": {
+          "colour": "Grey",
+          "tones": 256
+        },
+        "width": 2480,
+        "height": 3508,
+        "dpi": 300,
+        "colour": "Grey",
+        "stored": "Flate",
+        "method": "JPEG, quality 95",
+        "lossless": false,
+        "check": {
+          "dot": 4.8,
+          "tone": 0.31,
+          "detail": 0.9391,
+          "psnr": 36.8,
+          "peak": 41,
+          "pass": true,
+          "reasons": []
+        },
+        "refused": null
+      },
+      {
+        "page": 3,
+        "before": 5954877,
+        "after": 3477763,
+        "share": 0.07692364860678749,
+        "bitsPerPixel": 3.2,
+        "depth": {
+          "before": 8,
+          "after": 8
+        },
+        "used": {
+          "colour": "Grey",
+          "tones": 256
+        },
+        "width": 2480,
+        "height": 3508,
+        "dpi": 300,
+        "colour": "Grey",
+        "stored": "Flate",
+        "method": "JPEG, quality 95",
+        "lossless": false,
+        "check": {
+          "dot": 4.8,
+          "tone": 0.31,
+          "detail": 0.9391,
+          "psnr": 36.8,
+          "peak": 41,
+          "pass": true,
+          "reasons": []
+        },
+        "refused": null
+      },
+      {
+        "page": 4,
+        "before": 5954877,
+        "after": 3477781,
+        "share": 0.07692404674365734,
+        "bitsPerPixel": 3.2,
+        "depth": {
+          "before": 8,
+          "after": 8
+        },
+        "used": {
+          "colour": "Grey",
+          "tones": 256
+        },
+        "width": 2480,
+        "height": 3508,
+        "dpi": 300,
+        "colour": "Grey",
+        "stored": "Flate",
+        "method": "JPEG, quality 95",
+        "lossless": false,
+        "check": {
+          "dot": 4.8,
+          "tone": 0.31,
+          "detail": 0.9391,
+          "psnr": 36.8,
+          "peak": 41,
+          "pass": true,
+          "reasons": []
+        },
+        "refused": null
+      },
+      {
+        "page": 5,
+        "before": 5954877,
+        "after": 3477781,
+        "share": 0.07692404674365734,
+        "bitsPerPixel": 3.2,
+        "depth": {
+          "before": 8,
+          "after": 8
+        },
+        "used": {
+          "colour": "Grey",
+          "tones": 256
+        },
+        "width": 2480,
+        "height": 3508,
+        "dpi": 300,
+        "colour": "Grey",
+        "stored": "Flate",
+        "method": "JPEG, quality 95",
+        "lossless": false,
+        "check": {
+          "dot": 4.8,
+          "tone": 0.31,
+          "detail": 0.9391,
+          "psnr": 36.8,
+          "peak": 41,
+          "pass": true,
+          "reasons": []
+        },
+        "refused": null
+      },
+      {
+        "page": 6,
+        "before": 5954877,
+        "after": 3477781,
+        "share": 0.07692404674365734,
+        "bitsPerPixel": 3.2,
+        "depth": {
+          "before": 8,
+          "after": 8
+        },
+        "used": {
+          "colour": "Grey",
+          "tones": 256
+        },
+        "width": 2480,
+        "height": 3508,
+        "dpi": 300,
+        "colour": "Grey",
+        "stored": "Flate",
+        "method": "JPEG, quality 95",
+        "lossless": false,
+        "check": {
+          "dot": 4.8,
+          "tone": 0.31,
+          "detail": 0.9391,
+          "psnr": 36.8,
+          "peak": 41,
+          "pass": true,
+          "reasons": []
+        },
+        "refused": null
+      },
+      {
+        "page": 7,
+        "before": 5954877,
+        "after": 3477781,
+        "share": 0.07692404674365734,
+        "bitsPerPixel": 3.2,
+        "depth": {
+          "before": 8,
+          "after": 8
+        },
+        "used": {
+          "colour": "Grey",
+          "tones": 256
+        },
+        "width": 2480,
+        "height": 3508,
+        "dpi": 300,
+        "colour": "Grey",
+        "stored": "Flate",
+        "method": "JPEG, quality 95",
+        "lossless": false,
+        "check": {
+          "dot": 4.8,
+          "tone": 0.31,
+          "detail": 0.9391,
+          "psnr": 36.8,
+          "peak": 41,
+          "pass": true,
+          "reasons": []
+        },
+        "refused": null
+      },
+      {
+        "page": 8,
+        "before": 5954877,
+        "after": 3477781,
+        "share": 0.07692404674365734,
+        "bitsPerPixel": 3.2,
+        "depth": {
+          "before": 8,
+          "after": 8
+        },
+        "used": {
+          "colour": "Grey",
+          "tones": 256
+        },
+        "width": 2480,
+        "height": 3508,
+        "dpi": 300,
+        "colour": "Grey",
+        "stored": "Flate",
+        "method": "JPEG, quality 95",
+        "lossless": false,
+        "check": {
+          "dot": 4.8,
+          "tone": 0.31,
+          "detail": 0.9391,
+          "psnr": 36.8,
+          "peak": 41,
+          "pass": true,
+          "reasons": []
+        },
+        "refused": null
+      },
+      {
+        "page": 9,
+        "before": 5954877,
+        "after": 3477745,
+        "share": 0.07692325046991763,
+        "bitsPerPixel": 3.2,
+        "depth": {
+          "before": 8,
+          "after": 8
+        },
+        "used": {
+          "colour": "Grey",
+          "tones": 256
+        },
+        "width": 2480,
+        "height": 3508,
+        "dpi": 300,
+        "colour": "Grey",
+        "stored": "Flate",
+        "method": "JPEG, quality 95",
+        "lossless": false,
+        "check": {
+          "dot": 4.8,
+          "tone": 0.31,
+          "detail": 0.9391,
+          "psnr": 36.8,
+          "peak": 41,
+          "pass": true,
+          "reasons": []
+        },
+        "refused": null
+      },
+      {
+        "page": 10,
+        "before": 5954875,
+        "after": 3477552,
+        "share": 0.07691898155792418,
+        "bitsPerPixel": 3.2,
+        "depth": {
+          "before": 8,
+          "after": 8
+        },
+        "used": {
+          "colour": "Grey",
+          "tones": 256
+        },
+        "width": 2480,
+        "height": 3508,
+        "dpi": 300,
+        "colour": "Grey",
+        "stored": "Flate",
+        "method": "JPEG, quality 95",
+        "lossless": false,
+        "check": {
+          "dot": 4.8,
+          "tone": 0.31,
+          "detail": 0.9391,
+          "psnr": 36.8,
+          "peak": 41,
+          "pass": true,
+          "reasons": []
+        },
+        "refused": null
+      },
+      {
+        "page": 11,
+        "before": 5954875,
+        "after": 3477745,
+        "share": 0.07692325046991763,
+        "bitsPerPixel": 3.2,
+        "depth": {
+          "before": 8,
+          "after": 8
+        },
+        "used": {
+          "colour": "Grey",
+          "tones": 256
+        },
+        "width": 2480,
+        "height": 3508,
+        "dpi": 300,
+        "colour": "Grey",
+        "stored": "Flate",
+        "method": "JPEG, quality 95",
+        "lossless": false,
+        "check": {
+          "dot": 4.8,
+          "tone": 0.31,
+          "detail": 0.9391,
+          "psnr": 36.8,
+          "peak": 41,
+          "pass": true,
+          "reasons": []
+        },
+        "refused": null
+      },
+      {
+        "page": 12,
+        "before": 5954875,
+        "after": 3477688,
+        "share": 0.07692198970316308,
+        "bitsPerPixel": 3.2,
+        "depth": {
+          "before": 8,
+          "after": 8
+        },
+        "used": {
+          "colour": "Grey",
+          "tones": 256
+        },
+        "width": 2480,
+        "height": 3508,
+        "dpi": 300,
+        "colour": "Grey",
+        "stored": "Flate",
+        "method": "JPEG, quality 95",
+        "lossless": false,
+        "check": {
+          "dot": 4.8,
+          "tone": 0.31,
+          "detail": 0.9391,
+          "psnr": 36.8,
+          "peak": 41,
+          "pass": true,
+          "reasons": []
+        },
+        "refused": null
+      },
+      {
+        "page": 13,
+        "before": 5954875,
+        "after": 3477781,
+        "share": 0.07692404674365734,
+        "bitsPerPixel": 3.2,
+        "depth": {
+          "before": 8,
+          "after": 8
+        },
+        "used": {
+          "colour": "Grey",
+          "tones": 256
+        },
+        "width": 2480,
+        "height": 3508,
+        "dpi": 300,
+        "colour": "Grey",
+        "stored": "Flate",
+        "method": "JPEG, quality 95",
+        "lossless": false,
+        "check": {
+          "dot": 4.8,
+          "tone": 0.31,
+          "detail": 0.9391,
+          "psnr": 36.8,
+          "peak": 41,
+          "pass": true,
+          "reasons": []
+        },
+        "refused": null
+      }
+    ],
+    "check": {
+      "pages": 13,
+      "unread": [],
+      "dot": 1.3,
+      "tone": 0.29,
+      "detail": 0.994,
+      "peak": 6
+    },
+    "note": null,
+    "analysis": {
+      "gap": 26952085,
+      "imageShare": 0.9999351058797173,
+      "lossyShare": 0,
+      "needed": 0.350245030400996,
+      "realistic": false,
+      "largest": [
+        {
+          "page": 1,
+          "size": 5918932,
+          "share": 0.07692307692307693
+        },
+        {
+          "page": 2,
+          "size": 5918932,
+          "share": 0.07692307692307693
+        },
+        {
+          "page": 3,
+          "size": 5918932,
+          "share": 0.07692307692307693
+        },
+        {
+          "page": 4,
+          "size": 5918932,
+          "share": 0.07692307692307693
+        },
+        {
+          "page": 5,
+          "size": 5918932,
+          "share": 0.07692307692307693
+        },
+        {
+          "page": 6,
+          "size": 5918932,
+          "share": 0.07692307692307693
+        },
+        {
+          "page": 7,
+          "size": 5918932,
+          "share": 0.07692307692307693
+        },
+        {
+          "page": 8,
+          "size": 5918932,
+          "share": 0.07692307692307693
+        },
+        {
+          "page": 9,
+          "size": 5918932,
+          "share": 0.07692307692307693
+        },
+        {
+          "page": 10,
+          "size": 5918932,
+          "share": 0.07692307692307693
+        }
+      ]
+    },
+    "status": "checked",
+    "seconds": 32.345,
+    "peakMemory": 1390292992
+  },
+  {
+    "label": "Over 50 MB: pages with pictures, 20 pages",
+    "count": 20,
+    "size": 45374780,
+    "sameSize": true,
+    "worst": {
+      "dot": 4.1,
+      "tone": 0.44,
+      "detail": 0.9788,
+      "psnr": 42.7
+    },
+    "exact": 0,
+    "versions": [
+      {
+        "letter": "A",
+        "label": "Original quality",
+        "size": 71906482
+      },
+      {
+        "letter": "B",
+        "label": "Lossless optimized",
+        "size": 67557927
+      },
+      {
+        "letter": "C",
+        "label": "Quality-controlled compressed",
+        "size": 45374780
+      }
+    ],
+    "target": 50000000,
+    "input": 71906482,
+    "before": 71906482,
+    "estimated": 67556449,
+    "lossless": 67557927,
+    "final": 45374780,
+    "met": true,
+    "pageCount": 0,
+    "shared": 0,
+    "dropped": 1,
+    "attempts": [
+      {
+        "id": "lossless",
+        "label": "Lossless: the same pixels, stored better",
+        "size": 67557927,
+        "changed": 20,
+        "refused": 0,
+        "estimated": false
+      },
+      {
+        "id": "fine",
+        "label": "64 grey tones, or JPEG at quality 95",
+        "size": 45374780,
+        "changed": 11,
+        "refused": 0,
+        "estimated": false
+      }
+    ],
+    "pages": [
+      {
+        "page": 1,
+        "before": 1364826,
+        "after": 921994,
+        "share": 0.020323088960338066,
+        "bitsPerPixel": 0.85,
+        "depth": {
+          "before": 24,
+          "after": 24
+        },
+        "used": {
+          "colour": "Colour",
+          "tones": null
+        },
+        "width": 2480,
+        "height": 3508,
+        "dpi": 300,
+        "colour": "Colour",
+        "stored": "Flate",
+        "method": "Flate, colour",
+        "lossless": true,
+        "check": null,
+        "refused": null
+      },
+      {
+        "page": 2,
+        "before": 1364830,
+        "after": 921996,
+        "share": 0.020323133045416625,
+        "bitsPerPixel": 0.85,
+        "depth": {
+          "before": 24,
+          "after": 24
+        },
+        "used": {
+          "colour": "Colour",
+          "tones": null
+        },
+        "width": 2480,
+        "height": 3508,
+        "dpi": 300,
+        "colour": "Colour",
+        "stored": "Flate",
+        "method": "Flate, colour",
+        "lossless": true,
+        "check": null,
+        "refused": null
+      },
+      {
+        "page": 3,
+        "before": 1364836,
+        "after": 921998,
+        "share": 0.020323177130495182,
+        "bitsPerPixel": 0.85,
+        "depth": {
+          "before": 24,
+          "after": 24
+        },
+        "used": {
+          "colour": "Colour",
+          "tones": null
+        },
+        "width": 2480,
+        "height": 3508,
+        "dpi": 300,
+        "colour": "Colour",
+        "stored": "Flate",
+        "method": "Flate, colour",
+        "lossless": true,
+        "check": null,
+        "refused": null
+      },
+      {
+        "page": 4,
+        "before": 1364838,
+        "after": 921998,
+        "share": 0.020323177130495182,
+        "bitsPerPixel": 0.85,
+        "depth": {
+          "before": 24,
+          "after": 24
+        },
+        "used": {
+          "colour": "Colour",
+          "tones": null
+        },
+        "width": 2480,
+        "height": 3508,
+        "dpi": 300,
+        "colour": "Colour",
+        "stored": "Flate",
+        "method": "Flate, colour",
+        "lossless": true,
+        "check": null,
+        "refused": null
+      },
+      {
+        "page": 5,
+        "before": 1364837,
+        "after": 921998,
+        "share": 0.020323177130495182,
+        "bitsPerPixel": 0.85,
+        "depth": {
+          "before": 24,
+          "after": 24
+        },
+        "used": {
+          "colour": "Colour",
+          "tones": null
+        },
+        "width": 2480,
+        "height": 3508,
+        "dpi": 300,
+        "colour": "Colour",
+        "stored": "Flate",
+        "method": "Flate, colour",
+        "lossless": true,
+        "check": null,
+        "refused": null
+      },
+      {
+        "page": 6,
+        "before": 1364834,
+        "after": 885482,
+        "share": 0.019518271766169923,
+        "bitsPerPixel": 0.81,
+        "depth": {
+          "before": 24,
+          "after": 24
+        },
+        "used": {
+          "colour": "Colour",
+          "tones": null
+        },
+        "width": 2480,
+        "height": 3508,
+        "dpi": 300,
+        "colour": "Colour",
+        "stored": "Flate",
+        "method": "JPEG, quality 95",
+        "lossless": false,
+        "check": {
+          "dot": 4.4,
+          "tone": 1.13,
+          "detail": 0.9347,
+          "psnr": 44.8,
+          "peak": 42,
+          "pass": true,
+          "reasons": []
+        },
+        "refused": null
+      },
+      {
+        "page": 7,
+        "before": 733959,
+        "after": 515380,
+        "share": 0.011360283893798694,
+        "bitsPerPixel": 0.47,
+        "depth": {
+          "before": 8,
+          "after": 8
+        },
+        "used": {
+          "colour": "Grey",
+          "tones": 226
+        },
+        "width": 2480,
+        "height": 3508,
+        "dpi": 300,
+        "colour": "Grey",
+        "stored": "Flate",
+        "method": "Flate, grey",
+        "lossless": true,
+        "check": null,
+        "refused": null
+      },
+      {
+        "page": 8,
+        "before": 733965,
+        "after": 515380,
+        "share": 0.011360283893798694,
+        "bitsPerPixel": 0.47,
+        "depth": {
+          "before": 8,
+          "after": 8
+        },
+        "used": {
+          "colour": "Grey",
+          "tones": 226
+        },
+        "width": 2480,
+        "height": 3508,
+        "dpi": 300,
+        "colour": "Grey",
+        "stored": "Flate",
+        "method": "Flate, grey",
+        "lossless": true,
+        "check": null,
+        "refused": null
+      },
+      {
+        "page": 9,
+        "before": 733963,
+        "after": 515380,
+        "share": 0.011360283893798694,
+        "bitsPerPixel": 0.47,
+        "depth": {
+          "before": 8,
+          "after": 8
+        },
+        "used": {
+          "colour": "Grey",
+          "tones": 226
+        },
+        "width": 2480,
+        "height": 3508,
+        "dpi": 300,
+        "colour": "Grey",
+        "stored": "Flate",
+        "method": "Flate, grey",
+        "lossless": true,
+        "check": null,
+        "refused": null
+      },
+      {
+        "page": 10,
+        "before": 733963,
+        "after": 515381,
+        "share": 0.011360305936337972,
+        "bitsPerPixel": 0.47,
+        "depth": {
+          "before": 8,
+          "after": 8
+        },
+        "used": {
+          "colour": "Grey",
+          "tones": 226
+        },
+        "width": 2480,
+        "height": 3508,
+        "dpi": 300,
+        "colour": "Grey",
+        "stored": "Flate",
+        "method": "Flate, grey",
+        "lossless": true,
+        "check": null,
+        "refused": null
+      },
+      {
+        "page": 11,
+        "before": 6077429,
+        "after": 3781105,
+        "share": 0.08334515548190016,
+        "bitsPerPixel": 3.48,
+        "depth": {
+          "before": 8,
+          "after": 8
+        },
+        "used": {
+          "colour": "Grey",
+          "tones": 256
+        },
+        "width": 2480,
+        "height": 3508,
+        "dpi": 300,
+        "colour": "Grey",
+        "stored": "Flate",
+        "method": "JPEG, quality 95",
+        "lossless": false,
+        "check": {
+          "dot": 5.1,
+          "tone": 0.45,
+          "detail": 0.95,
+          "psnr": 36.6,
+          "peak": 40,
+          "pass": true,
+          "reasons": []
+        },
+        "refused": null
+      },
+      {
+        "page": 12,
+        "before": 6077428,
+        "after": 3780976,
+        "share": 0.08334231199433313,
+        "bitsPerPixel": 3.48,
+        "depth": {
+          "before": 8,
+          "after": 8
+        },
+        "used": {
+          "colour": "Grey",
+          "tones": 256
+        },
+        "width": 2480,
+        "height": 3508,
+        "dpi": 300,
+        "colour": "Grey",
+        "stored": "Flate",
+        "method": "JPEG, quality 95",
+        "lossless": false,
+        "check": {
+          "dot": 5.1,
+          "tone": 0.45,
+          "detail": 0.95,
+          "psnr": 36.6,
+          "peak": 40,
+          "pass": true,
+          "reasons": []
+        },
+        "refused": null
+      },
+      {
+        "page": 13,
+        "before": 6077428,
+        "after": 3780976,
+        "share": 0.08334231199433313,
+        "bitsPerPixel": 3.48,
+        "depth": {
+          "before": 8,
+          "after": 8
+        },
+        "used": {
+          "colour": "Grey",
+          "tones": 256
+        },
+        "width": 2480,
+        "height": 3508,
+        "dpi": 300,
+        "colour": "Grey",
+        "stored": "Flate",
+        "method": "JPEG, quality 95",
+        "lossless": false,
+        "check": {
+          "dot": 5.1,
+          "tone": 0.45,
+          "detail": 0.95,
+          "psnr": 36.6,
+          "peak": 40,
+          "pass": true,
+          "reasons": []
+        },
+        "refused": null
+      },
+      {
+        "page": 14,
+        "before": 6077428,
+        "after": 3780976,
+        "share": 0.08334231199433313,
+        "bitsPerPixel": 3.48,
+        "depth": {
+          "before": 8,
+          "after": 8
+        },
+        "used": {
+          "colour": "Grey",
+          "tones": 256
+        },
+        "width": 2480,
+        "height": 3508,
+        "dpi": 300,
+        "colour": "Grey",
+        "stored": "Flate",
+        "method": "JPEG, quality 95",
+        "lossless": false,
+        "check": {
+          "dot": 5.1,
+          "tone": 0.45,
+          "detail": 0.95,
+          "psnr": 36.6,
+          "peak": 40,
+          "pass": true,
+          "reasons": []
+        },
+        "refused": null
+      },
+      {
+        "page": 15,
+        "before": 6077428,
+        "after": 3780981,
+        "share": 0.08334242220702952,
+        "bitsPerPixel": 3.48,
+        "depth": {
+          "before": 8,
+          "after": 8
+        },
+        "used": {
+          "colour": "Grey",
+          "tones": 256
+        },
+        "width": 2480,
+        "height": 3508,
+        "dpi": 300,
+        "colour": "Grey",
+        "stored": "Flate",
+        "method": "JPEG, quality 95",
+        "lossless": false,
+        "check": {
+          "dot": 5.1,
+          "tone": 0.45,
+          "detail": 0.95,
+          "psnr": 36.6,
+          "peak": 40,
+          "pass": true,
+          "reasons": []
+        },
+        "refused": null
+      },
+      {
+        "page": 16,
+        "before": 6077428,
+        "after": 3780976,
+        "share": 0.08334231199433313,
+        "bitsPerPixel": 3.48,
+        "depth": {
+          "before": 8,
+          "after": 8
+        },
+        "used": {
+          "colour": "Grey",
+          "tones": 256
+        },
+        "width": 2480,
+        "height": 3508,
+        "dpi": 300,
+        "colour": "Grey",
+        "stored": "Flate",
+        "method": "JPEG, quality 95",
+        "lossless": false,
+        "check": {
+          "dot": 5.1,
+          "tone": 0.45,
+          "detail": 0.95,
+          "psnr": 36.6,
+          "peak": 40,
+          "pass": true,
+          "reasons": []
+        },
+        "refused": null
+      },
+      {
+        "page": 17,
+        "before": 6077428,
+        "after": 3780976,
+        "share": 0.08334231199433313,
+        "bitsPerPixel": 3.48,
+        "depth": {
+          "before": 8,
+          "after": 8
+        },
+        "used": {
+          "colour": "Grey",
+          "tones": 256
+        },
+        "width": 2480,
+        "height": 3508,
+        "dpi": 300,
+        "colour": "Grey",
+        "stored": "Flate",
+        "method": "JPEG, quality 95",
+        "lossless": false,
+        "check": {
+          "dot": 5.1,
+          "tone": 0.45,
+          "detail": 0.95,
+          "psnr": 36.6,
+          "peak": 40,
+          "pass": true,
+          "reasons": []
+        },
+        "refused": null
+      },
+      {
+        "page": 18,
+        "before": 6077428,
+        "after": 3781003,
+        "share": 0.08334290714289368,
+        "bitsPerPixel": 3.48,
+        "depth": {
+          "before": 8,
+          "after": 8
+        },
+        "used": {
+          "colour": "Grey",
+          "tones": 256
+        },
+        "width": 2480,
+        "height": 3508,
+        "dpi": 300,
+        "colour": "Grey",
+        "stored": "Flate",
+        "method": "JPEG, quality 95",
+        "lossless": false,
+        "check": {
+          "dot": 5.1,
+          "tone": 0.45,
+          "detail": 0.95,
+          "psnr": 36.6,
+          "peak": 40,
+          "pass": true,
+          "reasons": []
+        },
+        "refused": null
+      },
+      {
+        "page": 19,
+        "before": 6077431,
+        "after": 3780981,
+        "share": 0.08334242220702952,
+        "bitsPerPixel": 3.48,
+        "depth": {
+          "before": 8,
+          "after": 8
+        },
+        "used": {
+          "colour": "Grey",
+          "tones": 256
+        },
+        "width": 2480,
+        "height": 3508,
+        "dpi": 300,
+        "colour": "Grey",
+        "stored": "Flate",
+        "method": "JPEG, quality 95",
+        "lossless": false,
+        "check": {
+          "dot": 5.1,
+          "tone": 0.45,
+          "detail": 0.95,
+          "psnr": 36.6,
+          "peak": 40,
+          "pass": true,
+          "reasons": []
+        },
+        "refused": null
+      },
+      {
+        "page": 20,
+        "before": 6077430,
+        "after": 3780887,
+        "share": 0.08334035020833726,
+        "bitsPerPixel": 3.48,
+        "depth": {
+          "before": 8,
+          "after": 8
+        },
+        "used": {
+          "colour": "Grey",
+          "tones": 256
+        },
+        "width": 2480,
+        "height": 3508,
+        "dpi": 300,
+        "colour": "Grey",
+        "stored": "Flate",
+        "method": "JPEG, quality 95",
+        "lossless": false,
+        "check": {
+          "dot": 5.1,
+          "tone": 0.45,
+          "detail": 0.95,
+          "psnr": 36.6,
+          "peak": 40,
+          "pass": true,
+          "reasons": []
+        },
+        "refused": null
+      }
+    ],
+    "check": {
+      "pages": 20,
+      "unread": [],
+      "dot": 2.1,
+      "tone": 1.11,
+      "detail": 0.9938,
+      "peak": 6
+    },
+    "note": null,
+    "analysis": {
+      "gap": 17557928,
+      "imageShare": 0.9998978534369127,
+      "lossyShare": 0,
+      "needed": 0.2598944162392668,
+      "realistic": false,
+      "largest": [
+        {
+          "page": 11,
+          "size": 5995560,
+          "share": 0.08875854223025667
+        },
+        {
+          "page": 12,
+          "size": 5995560,
+          "share": 0.08875854223025667
+        },
+        {
+          "page": 13,
+          "size": 5995560,
+          "share": 0.08875854223025667
+        },
+        {
+          "page": 14,
+          "size": 5995560,
+          "share": 0.08875854223025667
+        },
+        {
+          "page": 15,
+          "size": 5995560,
+          "share": 0.08875854223025667
+        },
+        {
+          "page": 16,
+          "size": 5995560,
+          "share": 0.08875854223025667
+        },
+        {
+          "page": 17,
+          "size": 5995560,
+          "share": 0.08875854223025667
+        },
+        {
+          "page": 18,
+          "size": 5995560,
+          "share": 0.08875854223025667
+        },
+        {
+          "page": 19,
+          "size": 5995560,
+          "share": 0.08875854223025667
+        },
+        {
+          "page": 20,
+          "size": 5995560,
+          "share": 0.08875854223025667
+        }
+      ]
+    },
+    "status": "checked",
+    "seconds": 36.767,
+    "peakMemory": 1445412864
+  },
+  {
+    "label": "Over 50 MB: high-quality JPEG scans, 14 pages",
+    "count": 14,
+    "size": 47674507,
+    "sameSize": true,
+    "worst": {
+      "dot": 2.7,
+      "tone": 0.56,
+      "detail": 0.9939,
+      "psnr": 45.1
+    },
+    "exact": 1,
+    "versions": [
+      {
+        "letter": "A",
+        "label": "Original quality",
+        "size": 98178325
+      },
+      {
+        "letter": "B",
+        "label": "Lossless optimized",
+        "size": 84472705
+      },
+      {
+        "letter": "C",
+        "label": "Quality-controlled compressed",
+        "size": 47674507
+      }
+    ],
+    "target": 50000000,
+    "input": 98178325,
+    "before": 98178325,
+    "estimated": 84471643,
+    "lossless": 84472705,
+    "final": 47674507,
+    "met": true,
+    "pageCount": 0,
+    "shared": 0,
+    "dropped": 1,
+    "attempts": [
+      {
+        "id": "lossless",
+        "label": "Lossless: the same pixels, stored better",
+        "size": 84472705,
+        "changed": 14,
+        "refused": 0,
+        "estimated": false
+      },
+      {
+        "id": "fine",
+        "label": "64 grey tones, or JPEG at quality 95",
+        "size": 59512628,
+        "changed": 14,
+        "refused": 0,
+        "estimated": false
+      },
+      {
+        "id": "medium",
+        "label": "32 grey tones, or JPEG at quality 92",
+        "size": 47674507,
+        "changed": 14,
+        "refused": 0,
+        "estimated": false
+      }
+    ],
+    "pages": [
+      {
+        "page": 1,
+        "before": 7012316,
+        "after": 3404783,
+        "share": 0.07142857142857142,
+        "bitsPerPixel": 3.13,
+        "depth": {
+          "before": 8,
+          "after": 8
+        },
+        "used": {
+          "colour": "Grey",
+          "tones": 256
+        },
+        "width": 2480,
+        "height": 3508,
+        "dpi": 300,
+        "colour": "Grey",
+        "stored": "JPEG",
+        "method": "32 grey tones, Flate",
+        "lossless": false,
+        "check": {
+          "dot": 3.4,
+          "tone": 0.74,
+          "detail": 0.9941,
+          "psnr": 42,
+          "peak": 4,
+          "pass": true,
+          "reasons": []
+        },
+        "refused": null
+      },
+      {
+        "page": 2,
+        "before": 7012316,
+        "after": 3404783,
+        "share": 0.07142857142857142,
+        "bitsPerPixel": 3.13,
+        "depth": {
+          "before": 8,
+          "after": 8
+        },
+        "used": {
+          "colour": "Grey",
+          "tones": 256
+        },
+        "width": 2480,
+        "height": 3508,
+        "dpi": 300,
+        "colour": "Grey",
+        "stored": "JPEG",
+        "method": "32 grey tones, Flate",
+        "lossless": false,
+        "check": {
+          "dot": 3.4,
+          "tone": 0.74,
+          "detail": 0.9941,
+          "psnr": 42,
+          "peak": 4,
+          "pass": true,
+          "reasons": []
+        },
+        "refused": null
+      },
+      {
+        "page": 3,
+        "before": 7012316,
+        "after": 3404783,
+        "share": 0.07142857142857142,
+        "bitsPerPixel": 3.13,
+        "depth": {
+          "before": 8,
+          "after": 8
+        },
+        "used": {
+          "colour": "Grey",
+          "tones": 256
+        },
+        "width": 2480,
+        "height": 3508,
+        "dpi": 300,
+        "colour": "Grey",
+        "stored": "JPEG",
+        "method": "32 grey tones, Flate",
+        "lossless": false,
+        "check": {
+          "dot": 3.4,
+          "tone": 0.74,
+          "detail": 0.9941,
+          "psnr": 42,
+          "peak": 4,
+          "pass": true,
+          "reasons": []
+        },
+        "refused": null
+      },
+      {
+        "page": 4,
+        "before": 7012458,
+        "after": 3404783,
+        "share": 0.07142857142857142,
+        "bitsPerPixel": 3.13,
+        "depth": {
+          "before": 8,
+          "after": 8
+        },
+        "used": {
+          "colour": "Grey",
+          "tones": 256
+        },
+        "width": 2480,
+        "height": 3508,
+        "dpi": 300,
+        "colour": "Grey",
+        "stored": "JPEG",
+        "method": "32 grey tones, Flate",
+        "lossless": false,
+        "check": {
+          "dot": 3.4,
+          "tone": 0.74,
+          "detail": 0.9941,
+          "psnr": 42,
+          "peak": 4,
+          "pass": true,
+          "reasons": []
+        },
+        "refused": null
+      },
+      {
+        "page": 5,
+        "before": 7012316,
+        "after": 3404783,
+        "share": 0.07142857142857142,
+        "bitsPerPixel": 3.13,
+        "depth": {
+          "before": 8,
+          "after": 8
+        },
+        "used": {
+          "colour": "Grey",
+          "tones": 256
+        },
+        "width": 2480,
+        "height": 3508,
+        "dpi": 300,
+        "colour": "Grey",
+        "stored": "JPEG",
+        "method": "32 grey tones, Flate",
+        "lossless": false,
+        "check": {
+          "dot": 3.4,
+          "tone": 0.74,
+          "detail": 0.9941,
+          "psnr": 42,
+          "peak": 4,
+          "pass": true,
+          "reasons": []
+        },
+        "refused": null
+      },
+      {
+        "page": 6,
+        "before": 7012316,
+        "after": 3404783,
+        "share": 0.07142857142857142,
+        "bitsPerPixel": 3.13,
+        "depth": {
+          "before": 8,
+          "after": 8
+        },
+        "used": {
+          "colour": "Grey",
+          "tones": 256
+        },
+        "width": 2480,
+        "height": 3508,
+        "dpi": 300,
+        "colour": "Grey",
+        "stored": "JPEG",
+        "method": "32 grey tones, Flate",
+        "lossless": false,
+        "check": {
+          "dot": 3.4,
+          "tone": 0.74,
+          "detail": 0.9941,
+          "psnr": 42,
+          "peak": 4,
+          "pass": true,
+          "reasons": []
+        },
+        "refused": null
+      },
+      {
+        "page": 7,
+        "before": 7012316,
+        "after": 3404783,
+        "share": 0.07142857142857142,
+        "bitsPerPixel": 3.13,
+        "depth": {
+          "before": 8,
+          "after": 8
+        },
+        "used": {
+          "colour": "Grey",
+          "tones": 256
+        },
+        "width": 2480,
+        "height": 3508,
+        "dpi": 300,
+        "colour": "Grey",
+        "stored": "JPEG",
+        "method": "32 grey tones, Flate",
+        "lossless": false,
+        "check": {
+          "dot": 3.4,
+          "tone": 0.74,
+          "detail": 0.9941,
+          "psnr": 42,
+          "peak": 4,
+          "pass": true,
+          "reasons": []
+        },
+        "refused": null
+      },
+      {
+        "page": 8,
+        "before": 7012458,
+        "after": 3404783,
+        "share": 0.07142857142857142,
+        "bitsPerPixel": 3.13,
+        "depth": {
+          "before": 8,
+          "after": 8
+        },
+        "used": {
+          "colour": "Grey",
+          "tones": 256
+        },
+        "width": 2480,
+        "height": 3508,
+        "dpi": 300,
+        "colour": "Grey",
+        "stored": "JPEG",
+        "method": "32 grey tones, Flate",
+        "lossless": false,
+        "check": {
+          "dot": 3.4,
+          "tone": 0.74,
+          "detail": 0.9941,
+          "psnr": 42,
+          "peak": 4,
+          "pass": true,
+          "reasons": []
+        },
+        "refused": null
+      },
+      {
+        "page": 9,
+        "before": 7012316,
+        "after": 3404783,
+        "share": 0.07142857142857142,
+        "bitsPerPixel": 3.13,
+        "depth": {
+          "before": 8,
+          "after": 8
+        },
+        "used": {
+          "colour": "Grey",
+          "tones": 256
+        },
+        "width": 2480,
+        "height": 3508,
+        "dpi": 300,
+        "colour": "Grey",
+        "stored": "JPEG",
+        "method": "32 grey tones, Flate",
+        "lossless": false,
+        "check": {
+          "dot": 3.4,
+          "tone": 0.74,
+          "detail": 0.9941,
+          "psnr": 42,
+          "peak": 4,
+          "pass": true,
+          "reasons": []
+        },
+        "refused": null
+      },
+      {
+        "page": 10,
+        "before": 7012471,
+        "after": 3404783,
+        "share": 0.07142857142857142,
+        "bitsPerPixel": 3.13,
+        "depth": {
+          "before": 8,
+          "after": 8
+        },
+        "used": {
+          "colour": "Grey",
+          "tones": 256
+        },
+        "width": 2480,
+        "height": 3508,
+        "dpi": 300,
+        "colour": "Grey",
+        "stored": "JPEG",
+        "method": "32 grey tones, Flate",
+        "lossless": false,
+        "check": {
+          "dot": 3.4,
+          "tone": 0.74,
+          "detail": 0.9941,
+          "psnr": 42,
+          "peak": 4,
+          "pass": true,
+          "reasons": []
+        },
+        "refused": null
+      },
+      {
+        "page": 11,
+        "before": 7012316,
+        "after": 3404783,
+        "share": 0.07142857142857142,
+        "bitsPerPixel": 3.13,
+        "depth": {
+          "before": 8,
+          "after": 8
+        },
+        "used": {
+          "colour": "Grey",
+          "tones": 256
+        },
+        "width": 2480,
+        "height": 3508,
+        "dpi": 300,
+        "colour": "Grey",
+        "stored": "JPEG",
+        "method": "32 grey tones, Flate",
+        "lossless": false,
+        "check": {
+          "dot": 3.4,
+          "tone": 0.74,
+          "detail": 0.9941,
+          "psnr": 42,
+          "peak": 4,
+          "pass": true,
+          "reasons": []
+        },
+        "refused": null
+      },
+      {
+        "page": 12,
+        "before": 7012458,
+        "after": 3404783,
+        "share": 0.07142857142857142,
+        "bitsPerPixel": 3.13,
+        "depth": {
+          "before": 8,
+          "after": 8
+        },
+        "used": {
+          "colour": "Grey",
+          "tones": 256
+        },
+        "width": 2480,
+        "height": 3508,
+        "dpi": 300,
+        "colour": "Grey",
+        "stored": "JPEG",
+        "method": "32 grey tones, Flate",
+        "lossless": false,
+        "check": {
+          "dot": 3.4,
+          "tone": 0.74,
+          "detail": 0.9941,
+          "psnr": 42,
+          "peak": 4,
+          "pass": true,
+          "reasons": []
+        },
+        "refused": null
+      },
+      {
+        "page": 13,
+        "before": 7012316,
+        "after": 3404783,
+        "share": 0.07142857142857142,
+        "bitsPerPixel": 3.13,
+        "depth": {
+          "before": 8,
+          "after": 8
+        },
+        "used": {
+          "colour": "Grey",
+          "tones": 256
+        },
+        "width": 2480,
+        "height": 3508,
+        "dpi": 300,
+        "colour": "Grey",
+        "stored": "JPEG",
+        "method": "32 grey tones, Flate",
+        "lossless": false,
+        "check": {
+          "dot": 3.4,
+          "tone": 0.74,
+          "detail": 0.9941,
+          "psnr": 42,
+          "peak": 4,
+          "pass": true,
+          "reasons": []
+        },
+        "refused": null
+      },
+      {
+        "page": 14,
+        "before": 7012316,
+        "after": 3404783,
+        "share": 0.07142857142857142,
+        "bitsPerPixel": 3.13,
+        "depth": {
+          "before": 8,
+          "after": 8
+        },
+        "used": {
+          "colour": "Grey",
+          "tones": 256
+        },
+        "width": 2480,
+        "height": 3508,
+        "dpi": 300,
+        "colour": "Grey",
+        "stored": "JPEG",
+        "method": "32 grey tones, Flate",
+        "lossless": false,
+        "check": {
+          "dot": 3.4,
+          "tone": 0.74,
+          "detail": 0.9941,
+          "psnr": 42,
+          "peak": 4,
+          "pass": true,
+          "reasons": []
+        },
+        "refused": null
+      }
+    ],
+    "check": {
+      "pages": 14,
+      "unread": [],
+      "dot": 1.4,
+      "tone": 0.32,
+      "detail": 0.9946,
+      "peak": 4
+    },
+    "note": null,
+    "analysis": {
+      "gap": 34472706,
+      "imageShare": 0.9999458128869075,
+      "lossyShare": 1,
+      "needed": 0.4080928389827223,
+      "realistic": false,
+      "largest": [
+        {
+          "page": 2,
+          "size": 6033309,
+          "share": 0.07142857396550813
+        },
+        {
+          "page": 3,
+          "size": 6033309,
+          "share": 0.07142857396550813
+        },
+        {
+          "page": 4,
+          "size": 6033309,
+          "share": 0.07142857396550813
+        },
+        {
+          "page": 6,
+          "size": 6033309,
+          "share": 0.07142857396550813
+        },
+        {
+          "page": 7,
+          "size": 6033309,
+          "share": 0.07142857396550813
+        },
+        {
+          "page": 9,
+          "size": 6033309,
+          "share": 0.07142857396550813
+        },
+        {
+          "page": 10,
+          "size": 6033309,
+          "share": 0.07142857396550813
+        },
+        {
+          "page": 11,
+          "size": 6033309,
+          "share": 0.07142857396550813
+        },
+        {
+          "page": 12,
+          "size": 6033309,
+          "share": 0.07142857396550813
+        },
+        {
+          "page": 13,
+          "size": 6033309,
+          "share": 0.07142857396550813
+        }
+      ]
+    },
+    "status": "checked",
+    "seconds": 83.327,
+    "peakMemory": 1859362816
+  },
+  {
+    "label": "Over 50 MB, cannot be saved: random colour pixels, 6 pages",
+    "count": 6,
+    "size": 61221365,
+    "sameSize": true,
+    "worst": {
+      "dot": 0,
+      "tone": 0,
+      "detail": 1,
+      "psnr": 99
+    },
+    "exact": 0,
+    "versions": [
+      {
+        "letter": "A",
+        "label": "Original quality",
+        "size": 61221414
+      },
+      {
+        "letter": "B",
+        "label": "Lossless optimized",
+        "size": 61221365
+      }
+    ],
+    "target": 50000000,
+    "input": 61221414,
+    "before": 61221414,
+    "estimated": 61221414,
+    "lossless": 61221365,
+    "final": 61221365,
+    "met": false,
+    "pageCount": 0,
+    "shared": 0,
+    "dropped": 1,
+    "attempts": [
+      {
+        "id": "lossless",
+        "label": "Lossless: the same pixels, stored better",
+        "size": 61221365,
+        "changed": 0,
+        "refused": 0,
+        "estimated": false
+      },
+      {
+        "id": "fine",
+        "label": "64 grey tones, or JPEG at quality 95",
+        "size": 61221365,
+        "changed": 0,
+        "refused": 6,
+        "estimated": false
+      },
+      {
+        "id": "medium",
+        "label": "32 grey tones, or JPEG at quality 92",
+        "size": 61221365,
+        "changed": 0,
+        "refused": 6,
+        "estimated": false
+      },
+      {
+        "id": "strong",
+        "label": "16 grey tones, or JPEG at quality 88",
+        "size": 61221365,
+        "changed": 0,
+        "refused": 6,
+        "estimated": false
+      }
+    ],
+    "pages": [
+      {
+        "page": 1,
+        "before": 10203121,
+        "after": 10203121,
+        "share": 0.16666666666666666,
+        "bitsPerPixel": 24.01,
+        "depth": {
+          "before": 24,
+          "after": 24
+        },
+        "used": {
+          "colour": "Colour",
+          "tones": null
+        },
+        "width": 1700,
+        "height": 2000,
+        "dpi": 171,
+        "colour": "Colour",
+        "stored": "Flate",
+        "method": "Flate, unchanged",
+        "lossless": true,
+        "check": null,
+        "refused": "small dots or thin strokes would change, too much compression noise, single pixels would change strongly"
+      },
+      {
+        "page": 2,
+        "before": 10203121,
+        "after": 10203121,
+        "share": 0.16666666666666666,
+        "bitsPerPixel": 24.01,
+        "depth": {
+          "before": 24,
+          "after": 24
+        },
+        "used": {
+          "colour": "Colour",
+          "tones": null
+        },
+        "width": 1700,
+        "height": 2000,
+        "dpi": 171,
+        "colour": "Colour",
+        "stored": "Flate",
+        "method": "Flate, unchanged",
+        "lossless": true,
+        "check": null,
+        "refused": "small dots or thin strokes would change, too much compression noise, single pixels would change strongly"
+      },
+      {
+        "page": 3,
+        "before": 10203121,
+        "after": 10203121,
+        "share": 0.16666666666666666,
+        "bitsPerPixel": 24.01,
+        "depth": {
+          "before": 24,
+          "after": 24
+        },
+        "used": {
+          "colour": "Colour",
+          "tones": null
+        },
+        "width": 1700,
+        "height": 2000,
+        "dpi": 171,
+        "colour": "Colour",
+        "stored": "Flate",
+        "method": "Flate, unchanged",
+        "lossless": true,
+        "check": null,
+        "refused": "small dots or thin strokes would change, too much compression noise, single pixels would change strongly"
+      },
+      {
+        "page": 4,
+        "before": 10203121,
+        "after": 10203121,
+        "share": 0.16666666666666666,
+        "bitsPerPixel": 24.01,
+        "depth": {
+          "before": 24,
+          "after": 24
+        },
+        "used": {
+          "colour": "Colour",
+          "tones": null
+        },
+        "width": 1700,
+        "height": 2000,
+        "dpi": 171,
+        "colour": "Colour",
+        "stored": "Flate",
+        "method": "Flate, unchanged",
+        "lossless": true,
+        "check": null,
+        "refused": "small dots or thin strokes would change, too much compression noise, single pixels would change strongly"
+      },
+      {
+        "page": 5,
+        "before": 10203121,
+        "after": 10203121,
+        "share": 0.16666666666666666,
+        "bitsPerPixel": 24.01,
+        "depth": {
+          "before": 24,
+          "after": 24
+        },
+        "used": {
+          "colour": "Colour",
+          "tones": null
+        },
+        "width": 1700,
+        "height": 2000,
+        "dpi": 171,
+        "colour": "Colour",
+        "stored": "Flate",
+        "method": "Flate, unchanged",
+        "lossless": true,
+        "check": null,
+        "refused": "small dots or thin strokes would change, too much compression noise, single pixels would change strongly"
+      },
+      {
+        "page": 6,
+        "before": 10203121,
+        "after": 10203121,
+        "share": 0.16666666666666666,
+        "bitsPerPixel": 24.01,
+        "depth": {
+          "before": 24,
+          "after": 24
+        },
+        "used": {
+          "colour": "Colour",
+          "tones": null
+        },
+        "width": 1700,
+        "height": 2000,
+        "dpi": 171,
+        "colour": "Colour",
+        "stored": "Flate",
+        "method": "Flate, unchanged",
+        "lossless": true,
+        "check": null,
+        "refused": "small dots or thin strokes would change, too much compression noise, single pixels would change strongly"
+      }
+    ],
+    "check": {
+      "pages": 0,
+      "unread": [],
+      "dot": 0,
+      "tone": 0,
+      "detail": 1,
+      "peak": 0
+    },
+    "note": "No version below the limit passed the quality check, so the PDF is delivered with full quality.",
+    "analysis": {
+      "gap": 11221366,
+      "imageShare": 0.99995609379424,
+      "lossyShare": 0,
+      "needed": 0.18329166623449183,
+      "realistic": false,
+      "largest": [
+        {
+          "page": 1,
+          "size": 10203121,
+          "share": 0.16666666666666666
+        },
+        {
+          "page": 2,
+          "size": 10203121,
+          "share": 0.16666666666666666
+        },
+        {
+          "page": 3,
+          "size": 10203121,
+          "share": 0.16666666666666666
+        },
+        {
+          "page": 4,
+          "size": 10203121,
+          "share": 0.16666666666666666
+        },
+        {
+          "page": 5,
+          "size": 10203121,
+          "share": 0.16666666666666666
+        },
+        {
+          "page": 6,
+          "size": 10203121,
+          "share": 0.16666666666666666
+        }
+      ]
+    },
+    "status": "over",
+    "seconds": 32.046,
+    "peakMemory": 1339904000
+  }
+]

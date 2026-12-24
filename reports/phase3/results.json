@@ -1,0 +1,810 @@
+[
+  {
+    "kind": "clean",
+    "summary": "No edge artefacts were found; the edges were left as they are.",
+    "operations": [],
+    "strategy": "Minimal Enhancement",
+    "size": [
+      1749,
+      2481
+    ],
+    "dimensionsKept": true,
+    "before": {
+      "textKept": 0.9989023051591658,
+      "artefactLeft": 0,
+      "shadeLeft": 0,
+      "regionsKept": {
+        "header": 0.9993604093380236,
+        "pageNumber": 1,
+        "leftNote": 0.9985621854780733,
+        "rightWord": 0.9972375690607734,
+        "pulli": 0.9988460650819294
+      }
+    },
+    "afterClean": {
+      "textKept": 0.9989023051591658,
+      "artefactLeft": 0,
+      "shadeLeft": 0,
+      "regionsKept": {
+        "header": 0.9993604093380236,
+        "pageNumber": 1,
+        "leftNote": 0.9985621854780733,
+        "rightWord": 0.9972375690607734,
+        "pulli": 0.9988460650819294
+      }
+    },
+    "afterFinal": {
+      "textKept": 0.9890707774543025,
+      "artefactLeft": 0,
+      "shadeLeft": 0,
+      "regionsKept": {
+        "header": 0.9937639910457308,
+        "pageNumber": 0.9922580645161291,
+        "leftNote": 0.9762760603882099,
+        "rightWord": 0.9820441988950276,
+        "pulli": 0.990537733671821
+      }
+    },
+    "ms": 1987,
+    "spots": [
+      "top",
+      "bottom",
+      "left",
+      "right",
+      "top-left",
+      "top-right",
+      "bottom-left",
+      "bottom-right"
+    ]
+  },
+  {
+    "kind": "thick-border",
+    "summary": "Dark border removed (all four edges).",
+    "operations": [
+      {
+        "label": "Dark border removal",
+        "place": "all four edges",
+        "action": "removed"
+      }
+    ],
+    "strategy": "Minimal Enhancement",
+    "size": [
+      1749,
+      2481
+    ],
+    "dimensionsKept": true,
+    "before": {
+      "textKept": 0.9989159411199214,
+      "artefactLeft": 1,
+      "shadeLeft": 0,
+      "regionsKept": {
+        "header": 0.9995203070035178,
+        "pageNumber": 0.9987096774193548,
+        "leftNote": 0.9992810927390366,
+        "rightWord": 0.9965469613259669,
+        "pulli": 0.9990768520655435
+      }
+    },
+    "afterClean": {
+      "textKept": 0.9989159411199214,
+      "artefactLeft": 0,
+      "shadeLeft": 0,
+      "regionsKept": {
+        "header": 0.9995203070035178,
+        "pageNumber": 0.9987096774193548,
+        "leftNote": 0.9992810927390366,
+        "rightWord": 0.9965469613259669,
+        "pulli": 0.9990768520655435
+      }
+    },
+    "afterFinal": {
+      "textKept": 0.9890707774543025,
+      "artefactLeft": 0,
+      "shadeLeft": 0,
+      "regionsKept": {
+        "header": 0.9934441957147425,
+        "pageNumber": 0.9922580645161291,
+        "leftNote": 0.9748382458662832,
+        "rightWord": 0.9841160220994475,
+        "pulli": 0.9912300946226633
+      }
+    },
+    "ms": 3836,
+    "spots": [
+      "top",
+      "bottom",
+      "left",
+      "right",
+      "top-left",
+      "top-right",
+      "bottom-left",
+      "bottom-right"
+    ]
+  },
+  {
+    "kind": "thin-border",
+    "summary": "Thin border line removed (top, bottom, left, right).",
+    "operations": [
+      {
+        "label": "Thin border line removal",
+        "place": "top",
+        "action": "removed"
+      },
+      {
+        "label": "Thin border line removal",
+        "place": "bottom",
+        "action": "removed"
+      },
+      {
+        "label": "Thin border line removal",
+        "place": "left",
+        "action": "removed"
+      },
+      {
+        "label": "Thin border line removal",
+        "place": "right",
+        "action": "removed"
+      }
+    ],
+    "strategy": "Minimal Enhancement",
+    "size": [
+      1749,
+      2481
+    ],
+    "dimensionsKept": true,
+    "before": {
+      "textKept": 0.9989023051591658,
+      "artefactLeft": 1,
+      "shadeLeft": 0,
+      "regionsKept": {
+        "header": 0.9992005116725295,
+        "pageNumber": 0.9987096774193548,
+        "leftNote": 0.9992810927390366,
+        "rightWord": 0.9972375690607734,
+        "pulli": 0.9988460650819294
+      }
+    },
+    "afterClean": {
+      "textKept": 0.9989023051591658,
+      "artefactLeft": 0,
+      "shadeLeft": 0,
+      "regionsKept": {
+        "header": 0.9992005116725295,
+        "pageNumber": 0.9987096774193548,
+        "leftNote": 0.9992810927390366,
+        "rightWord": 0.9972375690607734,
+        "pulli": 0.9988460650819294
+      }
+    },
+    "afterFinal": {
+      "textKept": 0.9890980493758139,
+      "artefactLeft": 0,
+      "shadeLeft": 0,
+      "regionsKept": {
+        "header": 0.9940837863767189,
+        "pageNumber": 0.9883870967741936,
+        "leftNote": 0.9748382458662832,
+        "rightWord": 0.9861878453038674,
+        "pulli": 0.9912300946226633
+      }
+    },
+    "ms": 4550,
+    "spots": [
+      "top",
+      "bottom",
+      "left",
+      "right",
+      "top-left",
+      "top-right",
+      "bottom-left",
+      "bottom-right"
+    ]
+  },
+  {
+    "kind": "dark-top-bottom",
+    "summary": "Dark border removed (top, bottom).",
+    "operations": [
+      {
+        "label": "Dark border removal",
+        "place": "top",
+        "action": "removed"
+      },
+      {
+        "label": "Dark border removal",
+        "place": "bottom",
+        "action": "removed"
+      }
+    ],
+    "strategy": "Minimal Enhancement",
+    "size": [
+      1749,
+      2481
+    ],
+    "dimensionsKept": true,
+    "before": {
+      "textKept": 0.9989023051591658,
+      "artefactLeft": 1,
+      "shadeLeft": 0,
+      "regionsKept": {
+        "header": 0.9990406140070355,
+        "pageNumber": 1,
+        "leftNote": 0.9985621854780733,
+        "rightWord": 0.9972375690607734,
+        "pulli": 0.9993076390491576
+      }
+    },
+    "afterClean": {
+      "textKept": 0.9989023051591658,
+      "artefactLeft": 0,
+      "shadeLeft": 0,
+      "regionsKept": {
+        "header": 0.9990406140070355,
+        "pageNumber": 1,
+        "leftNote": 0.9985621854780733,
+        "rightWord": 0.9972375690607734,
+        "pulli": 0.9993076390491576
+      }
+    },
+    "afterFinal": {
+      "textKept": 0.9890094156309018,
+      "artefactLeft": 0,
+      "shadeLeft": 0,
+      "regionsKept": {
+        "header": 0.9932842980492484,
+        "pageNumber": 0.9883870967741936,
+        "leftNote": 0.9762760603882099,
+        "rightWord": 0.9820441988950276,
+        "pulli": 0.9898453727209785
+      }
+    },
+    "ms": 3758,
+    "spots": [
+      "top",
+      "bottom",
+      "left",
+      "right",
+      "top-left",
+      "top-right",
+      "bottom-left",
+      "bottom-right"
+    ]
+  },
+  {
+    "kind": "dark-left-right",
+    "summary": "Dark border removed (left, right).",
+    "operations": [
+      {
+        "label": "Dark border removal",
+        "place": "left",
+        "action": "removed"
+      },
+      {
+        "label": "Dark border removal",
+        "place": "right",
+        "action": "removed"
+      }
+    ],
+    "strategy": "Minimal Enhancement",
+    "size": [
+      1749,
+      2481
+    ],
+    "dimensionsKept": true,
+    "before": {
+      "textKept": 0.9989023051591658,
+      "artefactLeft": 1,
+      "shadeLeft": 0,
+      "regionsKept": {
+        "header": 0.9993604093380236,
+        "pageNumber": 0.9987096774193548,
+        "leftNote": 0.9982027318475917,
+        "rightWord": 0.9965469613259669,
+        "pulli": 0.9995384260327718
+      }
+    },
+    "afterClean": {
+      "textKept": 0.9989023051591658,
+      "artefactLeft": 0,
+      "shadeLeft": 0,
+      "regionsKept": {
+        "header": 0.9993604093380236,
+        "pageNumber": 0.9987096774193548,
+        "leftNote": 0.9982027318475917,
+        "rightWord": 0.9965469613259669,
+        "pulli": 0.9995384260327718
+      }
+    },
+    "afterFinal": {
+      "textKept": 0.9891253212973253,
+      "artefactLeft": 0,
+      "shadeLeft": 0,
+      "regionsKept": {
+        "header": 0.9937639910457308,
+        "pageNumber": 0.9896774193548387,
+        "leftNote": 0.9784327821711,
+        "rightWord": 0.9854972375690608,
+        "pulli": 0.9903069466882067
+      }
+    },
+    "ms": 4120,
+    "spots": [
+      "top",
+      "bottom",
+      "left",
+      "right",
+      "top-left",
+      "top-right",
+      "bottom-left",
+      "bottom-right"
+    ]
+  },
+  {
+    "kind": "corners",
+    "summary": "Corner artefact removed (top-left, top-right, bottom-left).",
+    "operations": [
+      {
+        "label": "Corner artefact removal",
+        "place": "top-left",
+        "action": "removed"
+      },
+      {
+        "label": "Corner artefact removal",
+        "place": "top-right",
+        "action": "removed"
+      },
+      {
+        "label": "Corner artefact removal",
+        "place": "bottom-left",
+        "action": "removed"
+      }
+    ],
+    "strategy": "Minimal Enhancement",
+    "size": [
+      1749,
+      2481
+    ],
+    "dimensionsKept": true,
+    "before": {
+      "textKept": 0.9989023051591658,
+      "artefactLeft": 1,
+      "shadeLeft": 0,
+      "regionsKept": {
+        "header": 0.9993604093380236,
+        "pageNumber": 1,
+        "leftNote": 0.9985621854780733,
+        "rightWord": 0.9972375690607734,
+        "pulli": 0.9988460650819294
+      }
+    },
+    "afterClean": {
+      "textKept": 0.9989023051591658,
+      "artefactLeft": 0,
+      "shadeLeft": 0,
+      "regionsKept": {
+        "header": 0.9993604093380236,
+        "pageNumber": 1,
+        "leftNote": 0.9985621854780733,
+        "rightWord": 0.9972375690607734,
+        "pulli": 0.9988460650819294
+      }
+    },
+    "afterFinal": {
+      "textKept": 0.9890912313954361,
+      "artefactLeft": 0,
+      "shadeLeft": 0,
+      "regionsKept": {
+        "header": 0.9937639910457308,
+        "pageNumber": 0.9922580645161291,
+        "leftNote": 0.9762760603882099,
+        "rightWord": 0.9820441988950276,
+        "pulli": 0.9912300946226633
+      }
+    },
+    "ms": 2969,
+    "spots": [
+      "top",
+      "bottom",
+      "left",
+      "right",
+      "top-left",
+      "top-right",
+      "bottom-left",
+      "bottom-right"
+    ]
+  },
+  {
+    "kind": "dots",
+    "summary": "28 isolated dots removed.",
+    "operations": [
+      {
+        "label": "Isolated dot removal",
+        "place": "top-left",
+        "action": "removed"
+      },
+      {
+        "label": "Isolated dot removal",
+        "place": "top-right",
+        "action": "removed"
+      },
+      {
+        "label": "Isolated dot removal",
+        "place": "left",
+        "action": "removed"
+      },
+      {
+        "label": "Isolated dot removal",
+        "place": "right",
+        "action": "removed"
+      },
+      {
+        "label": "Isolated dot removal",
+        "place": "margins",
+        "action": "removed"
+      },
+      {
+        "label": "Isolated dot removal",
+        "place": "bottom-left",
+        "action": "removed"
+      },
+      {
+        "label": "Isolated dot removal",
+        "place": "bottom",
+        "action": "removed"
+      },
+      {
+        "label": "Isolated dot removal",
+        "place": "bottom-right",
+        "action": "removed"
+      }
+    ],
+    "strategy": "Minimal Enhancement",
+    "size": [
+      1749,
+      2481
+    ],
+    "dimensionsKept": true,
+    "before": {
+      "textKept": 0.9989023051591658,
+      "artefactLeft": 1,
+      "shadeLeft": 0,
+      "regionsKept": {
+        "header": 0.9993604093380236,
+        "pageNumber": 1,
+        "leftNote": 0.9985621854780733,
+        "rightWord": 0.9972375690607734,
+        "pulli": 0.9988460650819294
+      }
+    },
+    "afterClean": {
+      "textKept": 0.9989023051591658,
+      "artefactLeft": 0,
+      "shadeLeft": 0,
+      "regionsKept": {
+        "header": 0.9993604093380236,
+        "pageNumber": 1,
+        "leftNote": 0.9985621854780733,
+        "rightWord": 0.9972375690607734,
+        "pulli": 0.9988460650819294
+      }
+    },
+    "afterFinal": {
+      "textKept": 0.9890707774543025,
+      "artefactLeft": 0,
+      "shadeLeft": 0,
+      "regionsKept": {
+        "header": 0.9937639910457308,
+        "pageNumber": 0.9922580645161291,
+        "leftNote": 0.9762760603882099,
+        "rightWord": 0.9820441988950276,
+        "pulli": 0.990537733671821
+      }
+    },
+    "ms": 2788,
+    "spots": [
+      "top",
+      "bottom",
+      "left",
+      "right",
+      "top-left",
+      "top-right",
+      "bottom-left",
+      "bottom-right"
+    ]
+  },
+  {
+    "kind": "binding",
+    "summary": "Binding shadow corrected (left).",
+    "operations": [
+      {
+        "label": "Binding shadow correction",
+        "place": "left",
+        "action": "corrected"
+      }
+    ],
+    "strategy": "Minimal Enhancement",
+    "size": [
+      1749,
+      2481
+    ],
+    "dimensionsKept": true,
+    "before": {
+      "textKept": 0.9991613884135242,
+      "artefactLeft": 0,
+      "shadeLeft": 88.61474121316104,
+      "regionsKept": {
+        "header": 0.9993604093380236,
+        "pageNumber": 1,
+        "leftNote": 1,
+        "rightWord": 0.9972375690607734,
+        "pulli": 0.9997692130163859
+      }
+    },
+    "afterClean": {
+      "textKept": 0.9981591452979798,
+      "artefactLeft": 0,
+      "shadeLeft": 0.9579835148173275,
+      "regionsKept": {
+        "header": 0.9993604093380236,
+        "pageNumber": 1,
+        "leftNote": 0.992451473759885,
+        "rightWord": 0.9972375690607734,
+        "pulli": 0.9979229171474728
+      }
+    },
+    "afterFinal": {
+      "textKept": 0.9900798385502246,
+      "artefactLeft": 0,
+      "shadeLeft": 0.0037669018085408432,
+      "regionsKept": {
+        "header": 0.9948832747041894,
+        "pageNumber": 0.9935483870967742,
+        "leftNote": 0.9730409777138749,
+        "rightWord": 0.9841160220994475,
+        "pulli": 0.9900761597045926
+      }
+    },
+    "ms": 3847,
+    "spots": [
+      "top",
+      "bottom",
+      "left",
+      "right",
+      "top-left",
+      "top-right",
+      "bottom-left",
+      "bottom-right"
+    ]
+  },
+  {
+    "kind": "edge-shadow",
+    "summary": "Edge shadow corrected (top & right).",
+    "operations": [
+      {
+        "label": "Edge shadow correction",
+        "place": "top & right",
+        "action": "corrected"
+      }
+    ],
+    "strategy": "Conservative Enhancement",
+    "size": [
+      1749,
+      2481
+    ],
+    "dimensionsKept": true,
+    "before": {
+      "textKept": 0.9989568490021886,
+      "artefactLeft": 0,
+      "shadeLeft": 43.67518862975691,
+      "regionsKept": {
+        "header": 1,
+        "pageNumber": 1,
+        "leftNote": 0.9985621854780733,
+        "rightWord": 1,
+        "pulli": 0.9988460650819294
+      }
+    },
+    "afterClean": {
+      "textKept": 0.9988204893946315,
+      "artefactLeft": 0,
+      "shadeLeft": 2.7442957634307743,
+      "regionsKept": {
+        "header": 0.998081228014071,
+        "pageNumber": 0.9974193548387097,
+        "leftNote": 0.9985621854780733,
+        "rightWord": 0.9958563535911602,
+        "pulli": 0.9988460650819294
+      }
+    },
+    "afterFinal": {
+      "textKept": 0.9999931820196222,
+      "artefactLeft": 0,
+      "shadeLeft": 1.836961795334127,
+      "regionsKept": {
+        "header": 1,
+        "pageNumber": 1,
+        "leftNote": 1,
+        "rightWord": 1,
+        "pulli": 1
+      }
+    },
+    "ms": 3603,
+    "spots": [
+      "top",
+      "bottom",
+      "left",
+      "right",
+      "top-left",
+      "top-right",
+      "bottom-left",
+      "bottom-right"
+    ]
+  },
+  {
+    "kind": "scanner-background",
+    "summary": "Scanner background removed (all four edges).",
+    "operations": [
+      {
+        "label": "Scanner background removal",
+        "place": "all four edges",
+        "action": "removed"
+      }
+    ],
+    "strategy": "Minimal Enhancement",
+    "size": [
+      1749,
+      2481
+    ],
+    "dimensionsKept": true,
+    "before": {
+      "textKept": 0.9988751176013417,
+      "artefactLeft": 1,
+      "shadeLeft": 0,
+      "regionsKept": {
+        "header": 0.9987723605752368,
+        "pageNumber": 0.9937888198757764,
+        "leftNote": 0.9983857949959645,
+        "rightWord": 1,
+        "pulli": 0.9989462592202318
+      }
+    },
+    "afterClean": {
+      "textKept": 0.9988751176013417,
+      "artefactLeft": 0,
+      "shadeLeft": 0,
+      "regionsKept": {
+        "header": 0.9987723605752368,
+        "pageNumber": 0.9937888198757764,
+        "leftNote": 0.9983857949959645,
+        "rightWord": 1,
+        "pulli": 0.9989462592202318
+      }
+    },
+    "afterFinal": {
+      "textKept": 0.9891056844057212,
+      "artefactLeft": 0,
+      "shadeLeft": 0,
+      "regionsKept": {
+        "header": 0.9936864258155034,
+        "pageNumber": 0.9937888198757764,
+        "leftNote": 0.9741727199354318,
+        "rightWord": 0.9884526558891455,
+        "pulli": 0.9918335089567967
+      }
+    },
+    "ms": 2248,
+    "spots": [
+      "top",
+      "bottom",
+      "left",
+      "right",
+      "top-left",
+      "top-right",
+      "bottom-left",
+      "bottom-right"
+    ]
+  },
+  {
+    "kind": "combined",
+    "summary": "Corner artefact removed (top-right); dark border removed (left); binding shadow corrected (left); 11 isolated dots removed.",
+    "operations": [
+      {
+        "label": "Corner artefact removal",
+        "place": "top-right",
+        "action": "removed"
+      },
+      {
+        "label": "Dark border removal",
+        "place": "left",
+        "action": "removed"
+      },
+      {
+        "label": "Binding shadow correction",
+        "place": "left",
+        "action": "corrected"
+      },
+      {
+        "label": "Isolated dot removal",
+        "place": "top-left",
+        "action": "removed"
+      },
+      {
+        "label": "Isolated dot removal",
+        "place": "top-right",
+        "action": "removed"
+      },
+      {
+        "label": "Isolated dot removal",
+        "place": "right",
+        "action": "removed"
+      },
+      {
+        "label": "Isolated dot removal",
+        "place": "margins",
+        "action": "removed"
+      },
+      {
+        "label": "Isolated dot removal",
+        "place": "bottom",
+        "action": "removed"
+      },
+      {
+        "label": "Isolated dot removal",
+        "place": "bottom-right",
+        "action": "removed"
+      }
+    ],
+    "strategy": "Minimal Enhancement",
+    "size": [
+      1749,
+      2481
+    ],
+    "dimensionsKept": true,
+    "before": {
+      "textKept": 0.9989295770806772,
+      "artefactLeft": 1,
+      "shadeLeft": 40.57227306602466,
+      "regionsKept": {
+        "header": 0.9993604093380236,
+        "pageNumber": 1,
+        "leftNote": 0.9996405463695184,
+        "rightWord": 0.9972375690607734,
+        "pulli": 0.9990768520655435
+      }
+    },
+    "afterClean": {
+      "textKept": 0.9989227591002993,
+      "artefactLeft": 0.0004443499019121227,
+      "shadeLeft": 0.43639417369015226,
+      "regionsKept": {
+        "header": 0.9993604093380236,
+        "pageNumber": 1,
+        "leftNote": 0.9992810927390366,
+        "rightWord": 0.9972375690607734,
+        "pulli": 0.9990768520655435
+      }
+    },
+    "afterFinal": {
+      "textKept": 0.9890366875524133,
+      "artefactLeft": 0.00043016852206386347,
+      "shadeLeft": 0.05223601234037214,
+      "regionsKept": {
+        "header": 0.9937639910457308,
+        "pageNumber": 0.9922580645161291,
+        "leftNote": 0.9751976994967649,
+        "rightWord": 0.9820441988950276,
+        "pulli": 0.9900761597045926
+      }
+    },
+    "ms": 2717,
+    "spots": [
+      "top",
+      "bottom",
+      "left",
+      "right",
+      "top-left",
+      "top-right",
+      "bottom-left",
+      "bottom-right"
+    ]
+  }
+]

@@ -1,0 +1,479 @@
+[
+  {
+    "kind": "isolated-dots",
+    "method": {
+      "id": "selective",
+      "label": "Selective mark removal",
+      "reason": "Stray marks lie away from the letters."
+    },
+    "summary": "50 marks removed; 7 uncertain marks left in place.",
+    "strategy": "Minimal Enhancement",
+    "sizeKept": true,
+    "checks": {
+      "dimensionsKept": true,
+      "textPreserved": 1,
+      "strokeWeightChange": -0.00006335166039939111,
+      "dotsBesideLetters": 75,
+      "dotsKept": 75,
+      "textPixelsLightened": 0,
+      "newArtefacts": 0,
+      "readabilityRatio": 1.0000021594681374,
+      "originalTextPreserved": 0.9920709956207766,
+      "originalFaintKept": 1
+    },
+    "score": {
+      "strokesKept": 1,
+      "thickness": 0,
+      "smallMarks": 84,
+      "smallKept": 84,
+      "noise": {
+        "dot": {
+          "found": 52,
+          "left": 1
+        }
+      },
+      "grainBefore": 2.467016338478193,
+      "grainAfter": 2.466421599263495
+    },
+    "ms": 1272
+  },
+  {
+    "kind": "grain",
+    "method": {
+      "id": "combined",
+      "label": "Mark removal and background grain reduction",
+      "reason": "The paper shows visible grain; stray marks lie away from the letters."
+    },
+    "summary": "3,154 marks removed; background grain and patches reduced; 22 uncertain marks left in place.",
+    "strategy": "Conservative Enhancement",
+    "sizeKept": true,
+    "checks": {
+      "dimensionsKept": true,
+      "textPreserved": 1,
+      "strokeWeightChange": -0.0003096934035304866,
+      "dotsBesideLetters": 75,
+      "dotsKept": 75,
+      "textPixelsLightened": 0,
+      "newArtefacts": 0,
+      "readabilityRatio": 1.087878340964352,
+      "originalTextPreserved": 0.6301761711167271,
+      "originalFaintKept": 1
+    },
+    "score": {
+      "strokesKept": 0.9999531725591196,
+      "thickness": 0.0009716693982673164,
+      "smallMarks": 84,
+      "smallKept": 84,
+      "noise": {},
+      "grainBefore": 10.60067410709271,
+      "grainAfter": 3.5376203977419145
+    },
+    "ms": 1512
+  },
+  {
+    "kind": "white-spots",
+    "method": {
+      "id": "selective",
+      "label": "Selective mark removal",
+      "reason": "Stray marks lie away from the letters."
+    },
+    "summary": "40 marks removed.",
+    "strategy": "Minimal Enhancement",
+    "sizeKept": true,
+    "checks": {
+      "dimensionsKept": true,
+      "textPreserved": 1,
+      "strokeWeightChange": 0.001021694647060034,
+      "dotsBesideLetters": 76,
+      "dotsKept": 76,
+      "textPixelsLightened": 0,
+      "newArtefacts": 0.001020350159163256,
+      "readabilityRatio": 0.9999131375342096,
+      "originalTextPreserved": 1,
+      "originalFaintKept": 1
+    },
+    "score": {
+      "strokesKept": 1,
+      "thickness": 0,
+      "smallMarks": 84,
+      "smallKept": 84,
+      "noise": {
+        "white": {
+          "found": 40,
+          "left": 0
+        }
+      },
+      "grainBefore": 2.4889617437784786,
+      "grainAfter": 2.48901612598761
+    },
+    "ms": 1302
+  },
+  {
+    "kind": "scratches",
+    "method": {
+      "id": "conservative",
+      "label": "Conservative mark removal",
+      "reason": "Stray marks lie away from the letters; extra care was taken because the text is faint."
+    },
+    "summary": "5 marks removed.",
+    "strategy": "Faded Text Enhancement",
+    "sizeKept": true,
+    "checks": {
+      "dimensionsKept": true,
+      "textPreserved": 1,
+      "strokeWeightChange": -0.00035639806098064497,
+      "dotsBesideLetters": 35,
+      "dotsKept": 35,
+      "textPixelsLightened": 0,
+      "newArtefacts": 0,
+      "readabilityRatio": 1,
+      "originalTextPreserved": 0.981285256508697,
+      "originalFaintKept": 1
+    },
+    "score": {
+      "strokesKept": 1,
+      "thickness": 0,
+      "smallMarks": 35,
+      "smallKept": 35,
+      "noise": {
+        "scratch": {
+          "found": 5,
+          "left": 0
+        }
+      },
+      "grainBefore": 0.8513244343990565,
+      "grainAfter": 0.8511383325479045
+    },
+    "ms": 1103
+  },
+  {
+    "kind": "between-lines",
+    "method": {
+      "id": "selective",
+      "label": "Selective mark removal",
+      "reason": "Stray marks lie away from the letters."
+    },
+    "summary": "10 marks removed; 10 uncertain marks left in place.",
+    "strategy": "Minimal Enhancement",
+    "sizeKept": true,
+    "checks": {
+      "dimensionsKept": true,
+      "textPreserved": 1,
+      "strokeWeightChange": -6.88661297321147e-7,
+      "dotsBesideLetters": 76,
+      "dotsKept": 76,
+      "textPixelsLightened": 0,
+      "newArtefacts": 0,
+      "readabilityRatio": 1.0000003168222622,
+      "originalTextPreserved": 0.9991704056833053,
+      "originalFaintKept": 1
+    },
+    "score": {
+      "strokesKept": 1,
+      "thickness": 0,
+      "smallMarks": 84,
+      "smallKept": 84,
+      "noise": {
+        "between": {
+          "found": 15,
+          "left": 5
+        }
+      },
+      "grainBefore": 2.466069795999082,
+      "grainAfter": 2.4660094635154564
+    },
+    "ms": 1303
+  },
+  {
+    "kind": "touching-text",
+    "method": {
+      "id": "selective",
+      "label": "Selective mark removal",
+      "reason": "Stray marks lie away from the letters."
+    },
+    "summary": "8 marks removed; 5 uncertain marks left in place.",
+    "strategy": "Minimal Enhancement",
+    "sizeKept": true,
+    "checks": {
+      "dimensionsKept": true,
+      "textPreserved": 1,
+      "strokeWeightChange": -5.419414139673506e-8,
+      "dotsBesideLetters": 75,
+      "dotsKept": 75,
+      "textPixelsLightened": 0,
+      "newArtefacts": 0,
+      "readabilityRatio": 1.0000002150570328,
+      "originalTextPreserved": 0.9997672307441633,
+      "originalFaintKept": 1
+    },
+    "score": {
+      "strokesKept": 1,
+      "thickness": 0,
+      "smallMarks": 84,
+      "smallKept": 84,
+      "noise": {
+        "near": {
+          "found": 40,
+          "left": 32
+        },
+        "touching": {
+          "found": 60,
+          "left": 60
+        }
+      },
+      "grainBefore": 2.4652250899164447,
+      "grainAfter": 2.4651984463483836
+    },
+    "ms": 1277
+  },
+  {
+    "kind": "thin-strokes",
+    "method": {
+      "id": "selective",
+      "label": "Selective mark removal",
+      "reason": "Stray marks lie away from the letters."
+    },
+    "summary": "29 marks removed; 6 uncertain marks left in place.",
+    "strategy": "Grayscale Optimization",
+    "sizeKept": true,
+    "checks": {
+      "dimensionsKept": true,
+      "textPreserved": 1,
+      "strokeWeightChange": -0.00003869081222140913,
+      "dotsBesideLetters": 76,
+      "dotsKept": 76,
+      "textPixelsLightened": 0,
+      "newArtefacts": 0,
+      "readabilityRatio": 1,
+      "originalTextPreserved": 0.9885554614229872,
+      "originalFaintKept": 1
+    },
+    "score": {
+      "strokesKept": 1,
+      "thickness": 0,
+      "smallMarks": 84,
+      "smallKept": 84,
+      "noise": {
+        "dot": {
+          "found": 31,
+          "left": 1
+        }
+      },
+      "grainBefore": 1.9600321748315388,
+      "grainAfter": 1.9598394525937537
+    },
+    "ms": 1132
+  },
+  {
+    "kind": "punctuation",
+    "method": {
+      "id": "selective",
+      "label": "Selective mark removal",
+      "reason": "Stray marks lie away from the letters."
+    },
+    "summary": "28 marks removed; 11 uncertain marks left in place.",
+    "strategy": "Minimal Enhancement",
+    "sizeKept": true,
+    "checks": {
+      "dimensionsKept": true,
+      "textPreserved": 1,
+      "strokeWeightChange": -0.000043499644536204585,
+      "dotsBesideLetters": 124,
+      "dotsKept": 124,
+      "textPixelsLightened": 0,
+      "newArtefacts": 0,
+      "readabilityRatio": 1.0000011767650638,
+      "originalTextPreserved": 0.9934260604802436,
+      "originalFaintKept": 1
+    },
+    "score": {
+      "strokesKept": 1,
+      "thickness": 0,
+      "smallMarks": 136,
+      "smallKept": 136,
+      "noise": {
+        "dot": {
+          "found": 29,
+          "left": 1
+        }
+      },
+      "grainBefore": 2.1974910561830794,
+      "grainAfter": 2.1971827274238374
+    },
+    "ms": 1124
+  },
+  {
+    "kind": "dense",
+    "method": {
+      "id": "selective",
+      "label": "Selective mark removal",
+      "reason": "Stray marks lie away from the letters."
+    },
+    "summary": "15 marks removed; 16 uncertain marks left in place.",
+    "strategy": "Minimal Enhancement",
+    "sizeKept": true,
+    "checks": {
+      "dimensionsKept": true,
+      "textPreserved": 1,
+      "strokeWeightChange": -0.00001766338911401988,
+      "dotsBesideLetters": 154,
+      "dotsKept": 154,
+      "textPixelsLightened": 0,
+      "newArtefacts": 0,
+      "readabilityRatio": 1.000000684440597,
+      "originalTextPreserved": 0.9958060389191893,
+      "originalFaintKept": 1
+    },
+    "score": {
+      "strokesKept": 1,
+      "thickness": 0,
+      "smallMarks": 162,
+      "smallKept": 162,
+      "noise": {
+        "dot": {
+          "found": 27,
+          "left": 11
+        }
+      },
+      "grainBefore": 2.792169929976175,
+      "grainAfter": 2.7919993663023845
+    },
+    "ms": 1045
+  },
+  {
+    "kind": "faded",
+    "method": {
+      "id": "conservative",
+      "label": "Conservative mark removal",
+      "reason": "Stray marks lie away from the letters; extra care was taken because the text is faint."
+    },
+    "summary": "19 marks removed; 6 uncertain marks left in place.",
+    "strategy": "Faded Text Enhancement",
+    "sizeKept": true,
+    "checks": {
+      "dimensionsKept": true,
+      "textPreserved": 1,
+      "strokeWeightChange": -0.00001075627833113657,
+      "dotsBesideLetters": 76,
+      "dotsKept": 76,
+      "textPixelsLightened": 0,
+      "newArtefacts": 0,
+      "readabilityRatio": 1,
+      "originalTextPreserved": 0.9967052324186403,
+      "originalFaintKept": 1
+    },
+    "score": {
+      "strokesKept": 1,
+      "thickness": 0,
+      "smallMarks": 84,
+      "smallKept": 84,
+      "noise": {
+        "dot": {
+          "found": 19,
+          "left": 0
+        }
+      },
+      "grainBefore": 1.2342609678466876,
+      "grainAfter": 1.2341791019805566
+    },
+    "ms": 1061
+  },
+  {
+    "kind": "low-res",
+    "method": {
+      "id": "conservative",
+      "label": "Conservative mark removal",
+      "reason": "Stray marks lie away from the letters; extra care was taken because the resolution is low."
+    },
+    "summary": "15 marks removed; 7 uncertain marks left in place.",
+    "strategy": "Minimal Enhancement",
+    "sizeKept": true,
+    "checks": {
+      "dimensionsKept": true,
+      "textPreserved": 1,
+      "strokeWeightChange": -0.000003925406584892599,
+      "dotsBesideLetters": 73,
+      "dotsKept": 73,
+      "textPixelsLightened": 0,
+      "newArtefacts": 0,
+      "readabilityRatio": 1.000010247881223,
+      "originalTextPreserved": 0.9980187931620061,
+      "originalFaintKept": 1
+    },
+    "score": {
+      "strokesKept": 1,
+      "thickness": 0,
+      "smallMarks": 83,
+      "smallKept": 83,
+      "noise": {
+        "dot": {
+          "found": 15,
+          "left": 0
+        }
+      },
+      "grainBefore": 3.675418567013784,
+      "grainAfter": 3.675756536674617
+    },
+    "ms": 253
+  },
+  {
+    "kind": "mixed-sizes",
+    "method": {
+      "id": "selective",
+      "label": "Selective mark removal",
+      "reason": "Stray marks lie away from the letters."
+    },
+    "summary": "11 marks removed; 14 uncertain marks left in place.",
+    "strategy": "Minimal Enhancement",
+    "sizeKept": true,
+    "checks": {
+      "dimensionsKept": true,
+      "textPreserved": 1,
+      "strokeWeightChange": -0.0000034134485658032787,
+      "dotsBesideLetters": 27,
+      "dotsKept": 27,
+      "textPixelsLightened": 0,
+      "newArtefacts": 0,
+      "readabilityRatio": 1.0000004072738393,
+      "originalTextPreserved": 0.9981540181362202,
+      "originalFaintKept": 1
+    },
+    "score": {
+      "strokesKept": 1,
+      "thickness": 0,
+      "smallMarks": 58,
+      "smallKept": 58,
+      "noise": {
+        "dot": {
+          "found": 11,
+          "left": 0
+        }
+      },
+      "grainBefore": 2.159292834337843,
+      "grainAfter": 2.159195853231428
+    },
+    "ms": 1162
+  },
+  {
+    "kind": "clean",
+    "method": {
+      "id": "none",
+      "label": "No noise removal needed",
+      "reason": "The paper is clean and no mark can be called noise with confidence."
+    },
+    "summary": "No noise was found; the page was left as it is.",
+    "strategy": "Minimal Enhancement",
+    "sizeKept": true,
+    "checks": null,
+    "score": {
+      "strokesKept": 1,
+      "thickness": 0,
+      "smallMarks": 84,
+      "smallKept": 84,
+      "noise": {},
+      "grainBefore": 2.1458917246724876,
+      "grainAfter": 2.1458917246724876
+    },
+    "ms": 652
+  }
+]

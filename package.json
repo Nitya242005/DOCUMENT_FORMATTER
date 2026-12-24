@@ -1,0 +1,36 @@
+{
+  "name": "cict-document-formatter",
+  "version": "0.1.0",
+  "description": "CICT Document Formatter - transform scanned manuscripts and documents into clean, print-ready PDFs.",
+  "private": true,
+  "type": "module",
+  "main": "server/index.js",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "start": "node server/index.js",
+    "dev": "node --watch server/index.js",
+    "test": "node --test --test-concurrency=1 \"tests/**/*.test.js\"",
+    "evaluate": "node scripts/evaluate-enhancement.js reports/phase2",
+    "evaluate:edges": "node scripts/evaluate-edges.js reports/phase3",
+    "evaluate:noise": "node scripts/evaluate-noise.js reports/phase4",
+    "evaluate:stamps": "node scripts/evaluate-stamps.js reports/phase5",
+    "evaluate:watermark": "node scripts/evaluate-watermark.js reports/phase6",
+    "evaluate:compression": "node scripts/evaluate-compression.js reports/phase7"
+  },
+  "dependencies": {
+    "@napi-rs/canvas": "^1.2.1",
+    "@napi-rs/image": "^1.16.1",
+    "@pdf-lib/fontkit": "^1.1.1",
+    "express": "^5.3.0",
+    "htmlparser2": "^10.1.0",
+    "multer": "^2.5.0",
+    "pdf-lib": "^1.17.1",
+    "pdfjs-dist": "^6.5.438",
+    "playwright-core": "^1.66.1",
+    "sharp": "^0.35.6",
+    "yauzl": "^3.4.0",
+    "yazl": "^3.3.1"
+  }
+}

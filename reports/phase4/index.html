@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Phase 4: noise removal before and after</title>
+<style>body{font:15px/1.5 system-ui,sans-serif;margin:24px auto;max-width:1640px;padding:0 16px;color:#2b2622}table{border-collapse:collapse;margin:12px 0}td,th{border:1px solid #ddd6ca;padding:5px 10px;text-align:left}img{max-width:100%;border:1px solid #ddd6ca;margin:4px 0 14px}section{margin-top:36px;border-top:2px solid #7a1f2b}</style></head><body>
+<h1>Phase 4: noise removal before and after</h1>
+<p>Synthetic pages with known text and known noise. Each image shows the uploaded page, the page before noise removal, and the final page. The full-page image adds the detected marks (green: uncertain, kept). Small marks are the pulli, punctuation marks and diacritics of the true text.</p>
+<table><tr><th>Page</th><th>Method</th><th>Small marks kept</th><th>Strokes kept</th><th>Thickness change</th><th>Noise removed</th><th>Background grain</th></tr>
+<tr><td><a href="#isolated-dots">isolated-dots</a></td><td>Selective mark removal</td><td>84 of 84</td><td>100.00%</td><td>0.00%</td><td>dot 51/52</td><td>2.5 → 2.5</td></tr>
+<tr><td><a href="#grain">grain</a></td><td>Mark removal and background grain reduction</td><td>84 of 84</td><td>100.00%</td><td>0.10%</td><td>–</td><td>10.6 → 3.5</td></tr>
+<tr><td><a href="#white-spots">white-spots</a></td><td>Selective mark removal</td><td>84 of 84</td><td>100.00%</td><td>0.00%</td><td>white 40/40</td><td>2.5 → 2.5</td></tr>
+<tr><td><a href="#scratches">scratches</a></td><td>Conservative mark removal</td><td>35 of 35</td><td>100.00%</td><td>0.00%</td><td>scratch 5/5</td><td>0.9 → 0.9</td></tr>
+<tr><td><a href="#between-lines">between-lines</a></td><td>Selective mark removal</td><td>84 of 84</td><td>100.00%</td><td>0.00%</td><td>between 10/15</td><td>2.5 → 2.5</td></tr>
+<tr><td><a href="#touching-text">touching-text</a></td><td>Selective mark removal</td><td>84 of 84</td><td>100.00%</td><td>0.00%</td><td>near 8/40, touching 0/60</td><td>2.5 → 2.5</td></tr>
+<tr><td><a href="#thin-strokes">thin-strokes</a></td><td>Selective mark removal</td><td>84 of 84</td><td>100.00%</td><td>0.00%</td><td>dot 30/31</td><td>2.0 → 2.0</td></tr>
+<tr><td><a href="#punctuation">punctuation</a></td><td>Selective mark removal</td><td>136 of 136</td><td>100.00%</td><td>0.00%</td><td>dot 28/29</td><td>2.2 → 2.2</td></tr>
+<tr><td><a href="#dense">dense</a></td><td>Selective mark removal</td><td>162 of 162</td><td>100.00%</td><td>0.00%</td><td>dot 16/27</td><td>2.8 → 2.8</td></tr>
+<tr><td><a href="#faded">faded</a></td><td>Conservative mark removal</td><td>84 of 84</td><td>100.00%</td><td>0.00%</td><td>dot 19/19</td><td>1.2 → 1.2</td></tr>
+<tr><td><a href="#low-res">low-res</a></td><td>Conservative mark removal</td><td>83 of 83</td><td>100.00%</td><td>0.00%</td><td>dot 15/15</td><td>3.7 → 3.7</td></tr>
+<tr><td><a href="#mixed-sizes">mixed-sizes</a></td><td>Selective mark removal</td><td>58 of 58</td><td>100.00%</td><td>0.00%</td><td>dot 11/11</td><td>2.2 → 2.2</td></tr>
+<tr><td><a href="#clean">clean</a></td><td>No noise removal needed</td><td>84 of 84</td><td>100.00%</td><td>0.00%</td><td>–</td><td>2.1 → 2.1</td></tr>
+</table>
+<section id="isolated-dots"><h2>isolated-dots</h2><p>Selective mark removal. Stray marks lie away from the letters. 50 marks removed; 7 uncertain marks left in place.</p>
+<img loading="lazy" src="img/isolated-dots-full.png" alt="isolated-dots, full page"><h3>Text at 200%</h3><img loading="lazy" src="img/isolated-dots-text-200.png" alt="isolated-dots, text at 200%">
+<h3>Noise at 200%</h3><img loading="lazy" src="img/isolated-dots-noise-200.png" alt="isolated-dots, noise at 200%"></section>
+<section id="grain"><h2>grain</h2><p>Mark removal and background grain reduction. The paper shows visible grain; stray marks lie away from the letters. 3,154 marks removed; background grain and patches reduced; 22 uncertain marks left in place.</p>
+<img loading="lazy" src="img/grain-full.png" alt="grain, full page"><h3>Text at 200%</h3><img loading="lazy" src="img/grain-text-200.png" alt="grain, text at 200%">
+<h3>Noise at 200%</h3><img loading="lazy" src="img/grain-noise-200.png" alt="grain, noise at 200%"></section>
+<section id="white-spots"><h2>white-spots</h2><p>Selective mark removal. Stray marks lie away from the letters. 40 marks removed.</p>
+<img loading="lazy" src="img/white-spots-full.png" alt="white-spots, full page"><h3>Text at 200%</h3><img loading="lazy" src="img/white-spots-text-200.png" alt="white-spots, text at 200%">
+<h3>Noise at 200%</h3><img loading="lazy" src="img/white-spots-noise-200.png" alt="white-spots, noise at 200%"></section>
+<section id="scratches"><h2>scratches</h2><p>Conservative mark removal. Stray marks lie away from the letters; extra care was taken because the text is faint. 5 marks removed.</p>
+<img loading="lazy" src="img/scratches-full.png" alt="scratches, full page"><h3>Text at 200%</h3><img loading="lazy" src="img/scratches-text-200.png" alt="scratches, text at 200%">
+<h3>Noise at 200%</h3><img loading="lazy" src="img/scratches-noise-200.png" alt="scratches, noise at 200%"></section>
+<section id="between-lines"><h2>between-lines</h2><p>Selective mark removal. Stray marks lie away from the letters. 10 marks removed; 10 uncertain marks left in place.</p>
+<img loading="lazy" src="img/between-lines-full.png" alt="between-lines, full page"><h3>Text at 200%</h3><img loading="lazy" src="img/between-lines-text-200.png" alt="between-lines, text at 200%">
+<h3>Noise at 200%</h3><img loading="lazy" src="img/between-lines-noise-200.png" alt="between-lines, noise at 200%"></section>
+<section id="touching-text"><h2>touching-text</h2><p>Selective mark removal. Stray marks lie away from the letters. 8 marks removed; 5 uncertain marks left in place.</p>
+<img loading="lazy" src="img/touching-text-full.png" alt="touching-text, full page"><h3>Text at 200%</h3><img loading="lazy" src="img/touching-text-text-200.png" alt="touching-text, text at 200%">
+<h3>Noise at 200%</h3><img loading="lazy" src="img/touching-text-noise-200.png" alt="touching-text, noise at 200%"></section>
+<section id="thin-strokes"><h2>thin-strokes</h2><p>Selective mark removal. Stray marks lie away from the letters. 29 marks removed; 6 uncertain marks left in place.</p>
+<img loading="lazy" src="img/thin-strokes-full.png" alt="thin-strokes, full page"><h3>Text at 200%</h3><img loading="lazy" src="img/thin-strokes-text-200.png" alt="thin-strokes, text at 200%">
+<h3>Noise at 200%</h3><img loading="lazy" src="img/thin-strokes-noise-200.png" alt="thin-strokes, noise at 200%"></section>
+<section id="punctuation"><h2>punctuation</h2><p>Selective mark removal. Stray marks lie away from the letters. 28 marks removed; 11 uncertain marks left in place.</p>
+<img loading="lazy" src="img/punctuation-full.png" alt="punctuation, full page"><h3>Text at 200%</h3><img loading="lazy" src="img/punctuation-text-200.png" alt="punctuation, text at 200%">
+<h3>Noise at 200%</h3><img loading="lazy" src="img/punctuation-noise-200.png" alt="punctuation, noise at 200%"></section>
+<section id="dense"><h2>dense</h2><p>Selective mark removal. Stray marks lie away from the letters. 15 marks removed; 16 uncertain marks left in place.</p>
+<img loading="lazy" src="img/dense-full.png" alt="dense, full page"><h3>Text at 200%</h3><img loading="lazy" src="img/dense-text-200.png" alt="dense, text at 200%">
+<h3>Noise at 200%</h3><img loading="lazy" src="img/dense-noise-200.png" alt="dense, noise at 200%"></section>
+<section id="faded"><h2>faded</h2><p>Conservative mark removal. Stray marks lie away from the letters; extra care was taken because the text is faint. 19 marks removed; 6 uncertain marks left in place.</p>
+<img loading="lazy" src="img/faded-full.png" alt="faded, full page"><h3>Text at 200%</h3><img loading="lazy" src="img/faded-text-200.png" alt="faded, text at 200%">
+<h3>Noise at 200%</h3><img loading="lazy" src="img/faded-noise-200.png" alt="faded, noise at 200%"></section>
+<section id="low-res"><h2>low-res</h2><p>Conservative mark removal. Stray marks lie away from the letters; extra care was taken because the resolution is low. 15 marks removed; 7 uncertain marks left in place.</p>
+<img loading="lazy" src="img/low-res-full.png" alt="low-res, full page"><h3>Text at 200%</h3><img loading="lazy" src="img/low-res-text-200.png" alt="low-res, text at 200%">
+<h3>Noise at 200%</h3><img loading="lazy" src="img/low-res-noise-200.png" alt="low-res, noise at 200%"></section>
+<section id="mixed-sizes"><h2>mixed-sizes</h2><p>Selective mark removal. Stray marks lie away from the letters. 11 marks removed; 14 uncertain marks left in place.</p>
+<img loading="lazy" src="img/mixed-sizes-full.png" alt="mixed-sizes, full page"><h3>Text at 200%</h3><img loading="lazy" src="img/mixed-sizes-text-200.png" alt="mixed-sizes, text at 200%">
+<h3>Noise at 200%</h3><img loading="lazy" src="img/mixed-sizes-noise-200.png" alt="mixed-sizes, noise at 200%"></section>
+<section id="clean"><h2>clean</h2><p>No noise removal needed. The paper is clean and no mark can be called noise with confidence. No noise was found; the page was left as it is.</p>
+<img loading="lazy" src="img/clean-full.png" alt="clean, full page"><h3>Text at 200%</h3><img loading="lazy" src="img/clean-text-200.png" alt="clean, text at 200%">
+<h3>Noise at 200%</h3><img loading="lazy" src="img/clean-noise-200.png" alt="clean, noise at 200%"></section>
+</body></html>

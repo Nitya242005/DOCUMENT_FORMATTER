@@ -1,0 +1,212 @@
+[
+  {
+    "name": "1-1",
+    "label": "A4 portrait, free bottom",
+    "status": "usual or common place",
+    "pictures": true,
+    "found": 1,
+    "sameSize": true,
+    "outside": 0,
+    "inside": 87,
+    "contentUnder": 0,
+    "mark": {
+      "x": 0.37236542927452293,
+      "y": 0.021492840697478588,
+      "width": 0.25526914145095436,
+      "level": true
+    },
+    "fromBottom": 0.021492840697478588
+  },
+  {
+    "name": "2-1",
+    "label": "A4, page number at the bottom",
+    "status": "moved",
+    "pictures": true,
+    "found": 1,
+    "sameSize": true,
+    "outside": 0,
+    "inside": 87,
+    "contentUnder": 0,
+    "mark": {
+      "x": 0.37236542927452293,
+      "y": 0.03940354127871093,
+      "width": 0.25526914145095436,
+      "level": true
+    },
+    "fromBottom": 0.03940354127871093
+  },
+  {
+    "name": "3-1",
+    "label": "A4, footnotes to the bottom",
+    "status": "moved",
+    "pictures": true,
+    "found": 1,
+    "sameSize": true,
+    "outside": 0,
+    "inside": 87,
+    "contentUnder": 0,
+    "mark": {
+      "x": 0.6847308585490457,
+      "y": 0.021492840697478588,
+      "width": 0.25526914145095436,
+      "level": true
+    },
+    "fromBottom": 0.021492840697478588
+  },
+  {
+    "name": "4-1",
+    "label": "A4, text close to the edge",
+    "status": "moved",
+    "pictures": true,
+    "found": 1,
+    "sameSize": true,
+    "outside": 0,
+    "inside": 87,
+    "contentUnder": 0,
+    "mark": {
+      "x": 0.37236542927452293,
+      "y": 0.015522607170401326,
+      "width": 0.25526914145095436,
+      "level": true
+    },
+    "fromBottom": 0.015522607170401326
+  },
+  {
+    "name": "5-1",
+    "label": "A4, very faint note at the bottom",
+    "status": "moved",
+    "pictures": true,
+    "found": 1,
+    "sameSize": true,
+    "outside": 0,
+    "inside": 87,
+    "contentUnder": 0,
+    "mark": {
+      "x": 0.37236542927452293,
+      "y": 0.04537377480578819,
+      "width": 0.25526914145095436,
+      "level": true
+    },
+    "fromBottom": 0.04537377480578819
+  },
+  {
+    "name": "6-1",
+    "label": "A4, picture over the whole page",
+    "status": "not added: no free space",
+    "pictures": true,
+    "found": 0,
+    "sameSize": true,
+    "outside": 0,
+    "inside": 0,
+    "contentUnder": 0,
+    "fromBottom": null
+  },
+  {
+    "name": "7-1",
+    "label": "A5 portrait, 150 dpi",
+    "status": "moved",
+    "pictures": true,
+    "found": 1,
+    "sameSize": true,
+    "outside": 0,
+    "inside": 87,
+    "contentUnder": 0,
+    "mark": {
+      "x": 0.3721559774485975,
+      "y": 0.03933898492711896,
+      "width": 0.25568804510280546,
+      "level": true
+    },
+    "fromBottom": 0.03933898492711896
+  },
+  {
+    "name": "8-1",
+    "label": "A4 landscape",
+    "status": "moved",
+    "pictures": true,
+    "found": 1,
+    "sameSize": true,
+    "outside": 0,
+    "inside": 87,
+    "contentUnder": 0,
+    "mark": {
+      "x": 0.40975269065856346,
+      "y": 0.047283912550434626,
+      "width": 0.18049461868287317,
+      "level": true
+    },
+    "fromBottom": 0.047283912550434626
+  },
+  {
+    "name": "9-1",
+    "label": "Palm leaf, 42 × 6 cm",
+    "status": "usual or common place",
+    "pictures": true,
+    "found": 1,
+    "sameSize": true,
+    "outside": 0,
+    "inside": 87,
+    "contentUnder": 0,
+    "mark": {
+      "x": 0.4594349260236917,
+      "y": 0.06762540351081092,
+      "width": 0.08113014795261744,
+      "level": true
+    },
+    "fromBottom": 0.06762540351081092
+  },
+  {
+    "name": "10-1",
+    "label": "A4, 600 dpi",
+    "status": "moved",
+    "pictures": true,
+    "found": 1,
+    "sameSize": true,
+    "outside": 0,
+    "inside": 87,
+    "contentUnder": 0,
+    "mark": {
+      "x": 0.37236542927452293,
+      "y": 0.03940354127871093,
+      "width": 0.25526914145095436,
+      "level": true
+    },
+    "fromBottom": 0.03940354127871093
+  },
+  {
+    "name": "11-1",
+    "label": "A4, brown paper",
+    "status": "usual or common place",
+    "pictures": true,
+    "found": 1,
+    "sameSize": true,
+    "outside": 0,
+    "inside": 72,
+    "contentUnder": 0,
+    "mark": {
+      "x": 0.37236542927452293,
+      "y": 0.021492840697478588,
+      "width": 0.25526914145095436,
+      "level": true
+    },
+    "fromBottom": 0.021492840697478588
+  },
+  {
+    "name": "12-1",
+    "label": "Born-digital text, turned by 90°",
+    "status": "usual or common place",
+    "pictures": true,
+    "found": 1,
+    "sameSize": true,
+    "outside": 0,
+    "inside": 89,
+    "contentUnder": 0,
+    "mark": {
+      "x": 0.40975269065856346,
+      "y": 0.0303968009252793,
+      "width": 0.18049461868287317,
+      "level": true
+    },
+    "fromBottom": 0.0303968009252793
+  }
+]

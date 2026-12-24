@@ -1,0 +1,362 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>CICT Document Formatter</title>
+  <meta name="description" content="Transform scanned manuscripts and documents into clean, print-ready PDFs.">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%237a1f2b'/%3E%3Ctext x='32' y='44' font-size='34' text-anchor='middle' fill='%23fff' font-family='Nirmala UI,Noto Sans Tamil,sans-serif'%3E%E0%AE%A4%3C/text%3E%3C/svg%3E">
+  <link rel="stylesheet" href="/css/styles.css">
+  <script type="module" src="/js/main.js"></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <div class="brand-mark" aria-hidden="true">த</div>
+      <div>
+        <h1>CICT Document Formatter</h1>
+        <p class="subtitle">Transform scanned manuscripts and documents into clean, print-ready PDFs.</p>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <div class="mode-tabs" role="tablist" aria-label="Choose how to provide documents">
+      <button type="button" role="tab" id="tab-upload" aria-controls="panel-upload" aria-selected="true" class="mode-tab">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 16V4m0 0-4 4m4-4 4 4M4 16v3a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-3"/></svg>
+        <span><strong>Upload Documents</strong><small>PDF, images or a folder</small></span>
+      </button>
+      <button type="button" role="tab" id="tab-url" aria-controls="panel-url" aria-selected="false" class="mode-tab" tabindex="-1">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M10 14a4 4 0 0 0 5.66 0l3-3a4 4 0 0 0-5.66-5.66l-1 1M14 10a4 4 0 0 0-5.66 0l-3 3a4 4 0 0 0 5.66 5.66l1-1"/></svg>
+        <span><strong>Website URL</strong><small>Bulk PDF download as ZIP</small></span>
+      </button>
+    </div>
+
+    <!-- ===================== Option A: Upload ===================== -->
+    <section id="panel-upload" role="tabpanel" aria-labelledby="tab-upload" class="panel">
+      <div id="dropzone" class="dropzone" tabindex="0" aria-describedby="dropzone-hint">
+        <div class="dropzone-icon" aria-hidden="true">
+          <svg viewBox="0 0 48 48"><path d="M14 34h-2a8 8 0 0 1-1-15.94A12 12 0 0 1 34.5 16 9 9 0 0 1 36 34h-2"/><path d="M24 40V22m0 0-6 6m6-6 6 6"/></svg>
+        </div>
+        <p class="dropzone-title">Drag and drop a PDF, images, or a folder here</p>
+        <p id="dropzone-hint" class="dropzone-hint">Upload one or more PDFs (each is processed on its own), or any number of JPG, JPEG, PNG and TIF/TIFF images (combined into one PDF).</p>
+        <div class="dropzone-actions">
+          <button type="button" class="btn btn-secondary" data-pick="pdf">Choose PDFs</button>
+          <button type="button" class="btn btn-secondary" data-pick="images">Choose images</button>
+          <button type="button" class="btn btn-secondary" data-pick="folder">Choose folder</button>
+        </div>
+        <input type="file" id="input-pdf" accept=".pdf,application/pdf" multiple hidden>
+        <input type="file" id="input-images" accept=".jpg,.jpeg,.png,.tif,.tiff,image/jpeg,image/png,image/tiff" multiple hidden>
+        <input type="file" id="input-folder" webkitdirectory directory multiple hidden>
+      </div>
+
+      <div id="notices" class="notices" aria-live="polite"></div>
+
+      <section id="files-card" class="card" hidden aria-labelledby="files-heading">
+        <div class="card-header">
+          <div>
+            <h2 id="files-heading">Uploaded files</h2>
+            <p id="files-summary" class="summary"></p>
+          </div>
+          <div class="card-actions">
+            <button type="button" class="btn btn-ghost" id="btn-sort" title="Sort images by file name (natural order: 1, 2, 10)">Sort by name</button>
+            <button type="button" class="btn btn-ghost" id="btn-reverse" title="Reverse the current order">Reverse</button>
+            <button type="button" class="btn btn-ghost btn-danger-text" id="btn-reset">Reset</button>
+          </div>
+        </div>
+        <p id="reorder-hint" class="reorder-hint">Drag the handle, or use the arrow buttons, to change the page order. The PDF follows this order from top to bottom.</p>
+        <ol id="file-list" class="file-list"></ol>
+      </section>
+
+      <section id="process-card" class="card" hidden aria-labelledby="process-heading">
+        <div class="card-header">
+          <div>
+            <h2 id="process-heading">Generate PDF</h2>
+            <p id="process-summary" class="summary"></p>
+          </div>
+        </div>
+        <div class="process-body">
+          <div class="field">
+            <label for="enhancement">Page enhancement</label>
+            <select id="enhancement" aria-describedby="enhancement-help">
+              <option value="adaptive" selected>Adaptive enhancement (recommended)</option>
+              <option value="none">None (keep the original pages)</option>
+            </select>
+            <p id="enhancement-help" class="field-help">Each page is analysed on its own: faded text, aged or yellowed paper, uneven lighting and poor exposure are corrected, and clean pages are left as they are. You can compare every page before the PDF is generated.</p>
+          </div>
+          <div class="field" id="edge-field">
+            <label class="check"><input type="checkbox" id="edge-cleaning" checked aria-describedby="edge-help"> Clean page edges</label>
+            <p id="edge-help" class="field-help">Removes black borders, edge and binding shadows, corner marks and stray dots. Pages are never cropped, and anything that may be text is kept. You can switch this off for single pages during review.</p>
+          </div>
+          <div class="field" id="noise-field">
+            <label class="check"><input type="checkbox" id="noise-removal" checked aria-describedby="noise-help"> Remove noise and stray marks</label>
+            <p id="noise-help" class="field-help">Removes stray dots, specks, scratches and background grain from the pages. Pulli, punctuation, vowel signs and handwriting are protected, and a mark that might be writing is always kept. You can switch this off for single pages during review.</p>
+          </div>
+          <div class="field" id="stamp-field">
+            <label class="check"><input type="checkbox" id="stamp-removal" checked aria-describedby="stamp-help"> Detect and remove stamps</label>
+            <p id="stamp-help" class="field-help">Finds library stamps, seals and other ink impressions. Only clear cases are removed on their own; for the others you decide during review. Text under a stamp is kept, and nothing is ever drawn in its place.</p>
+          </div>
+          <div class="field" id="watermark-field">
+            <label class="check"><input type="checkbox" id="watermark" checked aria-describedby="watermark-help"> Add the watermark "Classical Tamil Digital Library @CICT Chennai"</label>
+            <p id="watermark-help" class="field-help">A small grey line at the bottom centre of every page of the PDF. It is never put over text, page numbers, footnotes or pictures: where something stands in the way, it moves to a free place nearby. If a page has no free place, it is left out there and you are told.</p>
+          </div>
+          <div class="field" id="pagesize-field">
+            <label for="page-size">Page size for images</label>
+            <select id="page-size">
+              <option value="a4" selected>A4 (fit image, orientation follows the image)</option>
+              <option value="letter">US Letter (fit image, orientation follows the image)</option>
+              <option value="original">Original image size (no margins)</option>
+            </select>
+          </div>
+          <p id="pdf-note" class="muted" hidden>The uploaded PDF is copied exactly as it is. Its pages are not changed.</p>
+          <p id="pdf-enhance-note" class="muted" hidden>Each page of the PDF is rendered at its scanned resolution and analysed separately. The page sizes of the PDF are kept.</p>
+          <div class="process-actions">
+            <button type="button" class="btn btn-primary btn-lg" id="btn-process" disabled>Process document</button>
+          </div>
+          <div id="progress" class="progress-block" hidden>
+            <div class="progress-row">
+              <span id="progress-label">Starting…</span>
+              <span id="progress-percent">0%</span>
+            </div>
+            <div class="progress-track" role="progressbar" aria-labelledby="progress-label" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0">
+              <div id="progress-bar" class="progress-fill"></div>
+            </div>
+          </div>
+          <div id="result" class="result" hidden></div>
+        </div>
+      </section>
+
+      <section id="review-card" class="card review-card" hidden aria-labelledby="review-heading" tabindex="-1">
+        <div class="card-header">
+          <div>
+            <h2 id="review-heading">Compare and review</h2>
+            <p id="review-summary" class="summary"></p>
+          </div>
+          <div id="strategy-summary" class="strategy-summary" aria-label="Strategies used"></div>
+        </div>
+
+        <div class="review-toolbar">
+          <div class="pager" role="group" aria-label="Page navigation">
+            <button type="button" class="icon-btn" id="page-prev" aria-label="Previous page" title="Previous page (←)">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m15 6-6 6 6 6"/></svg>
+            </button>
+            <label class="pager-label">Page
+              <input type="number" id="page-number" min="1" value="1" inputmode="numeric" aria-label="Page number">
+              <span>of <span id="page-total">1</span></span>
+            </label>
+            <button type="button" class="icon-btn" id="page-next" aria-label="Next page" title="Next page (→)">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg>
+            </button>
+          </div>
+          <div class="segmented" role="radiogroup" aria-label="View" id="view-mode">
+            <button type="button" role="radio" aria-checked="true" data-view="split">Side by side</button>
+            <button type="button" role="radio" aria-checked="false" data-view="before">Original</button>
+            <button type="button" role="radio" aria-checked="false" data-view="after">Processed</button>
+          </div>
+          <div class="segmented" role="radiogroup" aria-label="Zoom" id="zoom-mode">
+            <button type="button" role="radio" aria-checked="true" data-zoom="fit">Fit</button>
+            <button type="button" role="radio" aria-checked="false" data-zoom="0.5">50%</button>
+            <button type="button" role="radio" aria-checked="false" data-zoom="1">100%</button>
+            <button type="button" role="radio" aria-checked="false" data-zoom="2">200%</button>
+          </div>
+        </div>
+
+        <div class="review-toolbar edge-toolbar">
+          <div class="segmented" role="radiogroup" aria-label="Compare the original with" id="compare-mode">
+            <button type="button" role="radio" aria-checked="true" data-compare="final">Final page</button>
+            <button type="button" role="radio" aria-checked="false" data-compare="cleaned">Edge cleaning only</button>
+            <button type="button" role="radio" aria-checked="false" data-compare="enhanced">Before noise removal</button>
+            <button type="button" role="radio" aria-checked="false" data-compare="stamped">Before stamp removal</button>
+            <button type="button" role="radio" aria-checked="false" data-compare="page">Final PDF page</button>
+            <button type="button" role="radio" aria-checked="false" data-compare="compressed" disabled title="Available after the PDF has been generated">Compressed PDF</button>
+          </div>
+          <label class="check"><input type="checkbox" id="show-regions"> Show detected edge regions</label>
+          <div class="edge-jump" role="group" aria-label="Zoom to an edge or corner" id="edge-jump">
+            <span class="edge-jump-label">Inspect</span>
+            <button type="button" data-jump="0,0" aria-label="Top-left corner" title="Top-left corner">↖</button>
+            <button type="button" data-jump="0.5,0" aria-label="Top edge" title="Top edge">↑</button>
+            <button type="button" data-jump="1,0" aria-label="Top-right corner" title="Top-right corner">↗</button>
+            <button type="button" data-jump="0,0.5" aria-label="Left edge" title="Left edge">←</button>
+            <button type="button" data-jump="1,0.5" aria-label="Right edge" title="Right edge">→</button>
+            <button type="button" data-jump="0,1" aria-label="Bottom-left corner" title="Bottom-left corner">↙</button>
+            <button type="button" data-jump="0.5,1" aria-label="Bottom edge" title="Bottom edge">↓</button>
+            <button type="button" data-jump="1,1" aria-label="Bottom-right corner" title="Bottom-right corner">↘</button>
+          </div>
+        </div>
+        <ul class="region-legend" id="region-legend" hidden aria-label="Colours of the detected regions">
+          <li><span class="swatch swatch-removed"></span>Removed</li>
+          <li><span class="swatch swatch-corrected"></span>Shadow corrected</li>
+          <li><span class="swatch swatch-dot"></span>Dot removed</li>
+          <li><span class="swatch swatch-undone"></span>Detected, left as it was</li>
+          <li><span class="swatch swatch-kept"></span>Uncertain, kept</li>
+        </ul>
+
+        <div class="review-toolbar noise-toolbar">
+          <label class="check"><input type="checkbox" id="show-noise"> Show detected noise</label>
+          <div class="edge-jump" role="group" aria-label="Inspect removed marks one by one">
+            <span class="edge-jump-label" id="noise-position">Removed marks</span>
+            <button type="button" id="noise-prev" aria-label="Previous removed mark" title="Previous removed mark">←</button>
+            <button type="button" id="noise-next" aria-label="Next removed mark" title="Next removed mark">→</button>
+          </div>
+        </div>
+        <ul class="region-legend" id="noise-legend" hidden aria-label="Colours of the detected noise">
+          <li><span class="swatch" style="background:#dc2626"></span>Isolated dot removed</li>
+          <li><span class="swatch" style="background:#ea580c"></span>Mark between lines removed</li>
+          <li><span class="swatch" style="background:#db2777"></span>Speck beside text removed</li>
+          <li><span class="swatch" style="background:#7c3aed"></span>Scratch removed</li>
+          <li><span class="swatch" style="background:#0891b2"></span>White spot filled</li>
+          <li><span class="swatch" style="background:#16a34a"></span>Uncertain, kept</li>
+        </ul>
+
+        <div class="review-toolbar stamp-toolbar">
+          <label class="check"><input type="checkbox" id="show-stamps" checked> Show detected stamps</label>
+          <div class="edge-jump" role="group" aria-label="Go through the detected stamps of all pages">
+            <span class="edge-jump-label" id="stamp-position" aria-live="polite">Stamps</span>
+            <button type="button" id="stamp-prev" aria-label="Previous stamp" title="Previous stamp">←</button>
+            <button type="button" id="stamp-next" aria-label="Next stamp" title="Next stamp">→</button>
+          </div>
+        </div>
+        <ul class="region-legend" id="stamp-legend" hidden aria-label="Colours of the detected stamps">
+          <li><span class="swatch" style="background:#dc2626"></span>Stamp removed</li>
+          <li><span class="swatch" style="background:#d97706"></span>Possible stamp, your decision is needed</li>
+          <li><span class="swatch" style="background:#16a34a"></span>Kept</li>
+        </ul>
+
+        <div class="review-toolbar watermark-toolbar">
+          <label class="check"><input type="checkbox" id="review-watermark" checked> Add the watermark</label>
+          <label class="check"><input type="checkbox" id="show-watermark"> Mark its position</label>
+          <div class="edge-jump" role="group" aria-label="Watermark on this page">
+            <span class="edge-jump-label" id="watermark-position" aria-live="polite">Watermark</span>
+            <button type="button" id="watermark-inspect" class="wide">Zoom to it (200%)</button>
+          </div>
+        </div>
+
+        <div class="viewer" id="viewer" data-view="split" data-zoom="fit">
+          <figure class="pane" data-pane="before">
+            <figcaption>Original</figcaption>
+            <div class="pane-scroll" tabindex="0" aria-label="Original page"><img alt="Original page" decoding="async"><div class="region-overlay" id="region-overlay" aria-hidden="true" hidden></div><div class="region-overlay noise-overlay" aria-hidden="true" hidden></div><div class="region-overlay stamp-overlay" aria-hidden="true" hidden></div></div>
+          </figure>
+          <figure class="pane" data-pane="after">
+            <figcaption><span id="after-caption">Processed</span> <span class="pane-strategy"></span></figcaption>
+            <div class="pane-scroll" tabindex="0" aria-label="Processed page"><img alt="Processed page" decoding="async"><div class="region-overlay noise-overlay" aria-hidden="true" hidden></div><div class="region-overlay stamp-overlay" aria-hidden="true" hidden></div><div class="region-overlay watermark-overlay" aria-hidden="true" hidden><div id="watermark-box"></div></div></div>
+          </figure>
+          <div class="viewer-busy" id="viewer-busy" hidden><span class="spinner" aria-hidden="true"></span> Re-processing this page…</div>
+        </div>
+        <p class="viewer-hint">Scroll or drag inside either side; both sides move together. Use 100% or 200% to inspect thin strokes and diacritics at full resolution.</p>
+
+        <div class="page-details" id="page-details" aria-live="polite"></div>
+
+        <div class="thumb-strip" id="thumb-strip" role="listbox" aria-label="Pages"></div>
+
+        <div class="review-footer">
+          <div id="build-progress" class="progress-block" hidden>
+            <div class="progress-row">
+              <span id="build-label">Generating PDF…</span>
+              <span id="build-percent">0%</span>
+            </div>
+            <div class="progress-track" role="progressbar" aria-labelledby="build-label" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0">
+              <div id="build-bar" class="progress-fill"></div>
+            </div>
+          </div>
+          <div id="build-result" class="result" hidden></div>
+          <div class="process-actions">
+            <button type="button" class="btn btn-primary btn-lg" id="btn-build">Generate PDF</button>
+            <span class="muted small" id="build-note">The PDF uses the processed pages exactly as shown, at full resolution.</span>
+          </div>
+        </div>
+      </section>
+    </section>
+
+    <!-- ===================== Option B: Bulk PDF download from a website (Phase 8) ===================== -->
+    <section id="panel-url" role="tabpanel" aria-labelledby="tab-url" class="panel" hidden>
+      <div class="card" id="web-card">
+        <div class="card-header">
+          <div>
+            <h2>Bulk PDF Download from Website</h2>
+            <p class="summary">Find the PDF documents of a digital library, choose them, and download them together as one ZIP. The PDFs stay exactly as they are: they are not formatted, watermarked or compressed.</p>
+          </div>
+        </div>
+        <ol class="web-steps" id="web-steps" aria-label="Steps">
+          <li data-step="1">Enter website URL</li>
+          <li data-step="2">Discover PDFs</li>
+          <li data-step="3">Review</li>
+          <li data-step="4">Select files</li>
+          <li data-step="5">Download PDFs</li>
+          <li data-step="6">Generate ZIP</li>
+          <li data-step="7">Download ZIP</li>
+        </ol>
+        <form id="url-form" class="url-form" novalidate>
+          <label for="url-input" class="visually-hidden">Website URL</label>
+          <input type="url" id="url-input" placeholder="https://www.example.org/digital-library" autocomplete="url" spellcheck="false" maxlength="2048">
+          <button type="submit" class="btn btn-secondary" id="url-submit">Validate URL</button>
+          <button type="button" class="btn btn-primary" id="url-discover">Discover PDFs</button>
+        </form>
+        <div id="url-result" class="url-result" aria-live="polite"></div>
+        <p class="muted small web-note">Only download documents you are allowed to download. The website's robots.txt rules are followed, requests are paced, and logins, paywalls or CAPTCHAs are never bypassed. Only pages of the same website are searched. The address of one page (for example https://library.cict.in/ebooks/tolkappiyam) searches that page alone; the home address of a website (https://library.cict.in/) searches the whole website.</p>
+
+        <div id="web-discovery" class="card-section progress-block is-indeterminate" hidden>
+          <div class="progress-row">
+            <span id="web-discovery-label">Searching the website…</span>
+            <button type="button" class="btn btn-ghost" id="web-cancel">Cancel</button>
+          </div>
+          <div class="progress-track" role="progressbar" aria-labelledby="web-discovery-label"><div class="progress-fill"></div></div>
+        </div>
+
+        <div id="web-results" class="card-section" hidden>
+          <dl class="web-stats" id="web-stats"></dl>
+          <div id="web-messages" aria-live="polite"></div>
+          <div class="web-toolbar" id="web-toolbar">
+            <button type="button" class="btn btn-ghost" id="web-select-all">Select all</button>
+            <button type="button" class="btn btn-ghost" id="web-select-none">Deselect all</button>
+            <span class="muted small" id="web-selected" aria-live="polite"></span>
+            <button type="button" class="btn btn-primary" id="web-download">Start Download</button>
+          </div>
+          <div class="web-list-wrap">
+            <table class="web-list" id="web-list">
+              <thead><tr><th scope="col"><span class="visually-hidden">Select</span></th><th scope="col">PDF</th><th scope="col">Size</th><th scope="col">Status</th></tr></thead>
+              <tbody></tbody>
+            </table>
+          </div>
+          <div id="web-progress" class="progress-block" hidden>
+            <div class="progress-row"><span id="web-progress-label">Downloading…</span><span id="web-progress-percent">0%</span></div>
+            <div class="progress-track" role="progressbar" aria-labelledby="web-progress-label" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"><div id="web-progress-bar" class="progress-fill"></div></div>
+          </div>
+          <div id="web-finish" class="result" hidden></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">Central Institute of Classical Tamil · Document Formatter</div>
+  </footer>
+
+  <template id="file-item-template">
+    <li class="file-item" draggable="false">
+      <button type="button" class="drag-handle" aria-label="Drag to reorder" title="Drag to reorder" draggable="true">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="6" r="1.5"/><circle cx="15" cy="6" r="1.5"/><circle cx="9" cy="12" r="1.5"/><circle cx="15" cy="12" r="1.5"/><circle cx="9" cy="18" r="1.5"/><circle cx="15" cy="18" r="1.5"/></svg>
+      </button>
+      <span class="file-index"></span>
+      <div class="file-thumb"></div>
+      <div class="file-info">
+        <div class="file-name"></div>
+        <div class="file-meta"></div>
+        <div class="file-upload">
+          <div class="mini-track"><div class="mini-fill"></div></div>
+        </div>
+      </div>
+      <div class="file-actions">
+        <button type="button" class="icon-btn" data-action="up" aria-label="Move up" title="Move up">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 15 6-6 6 6"/></svg>
+        </button>
+        <button type="button" class="icon-btn" data-action="down" aria-label="Move down" title="Move down">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+        </button>
+        <button type="button" class="icon-btn icon-btn-danger" data-action="remove" aria-label="Remove" title="Remove">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg>
+        </button>
+      </div>
+    </li>
+  </template>
+</body>
+</html>

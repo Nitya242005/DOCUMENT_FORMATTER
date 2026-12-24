@@ -1,0 +1,633 @@
+[
+  {
+    "type": "clean-bw",
+    "expected": "minimal",
+    "category": "minimal",
+    "label": "Minimal Enhancement",
+    "candidate": "Preserve (at most a gentle tone adjustment)",
+    "fallback": false,
+    "fBefore": 0.9953448669465701,
+    "fAfter": 0.9953893264644721,
+    "weight": 1.0092640606302354,
+    "meanChange": 0,
+    "reasons": [
+      "Already clean: white paper (253/255), dark ink (8/255), even lighting."
+    ],
+    "quality": {
+      "readabilityBefore": 0.895,
+      "readabilityAfter": 0.895,
+      "contrastBefore": 0.895,
+      "contrastAfter": 0.895,
+      "textPreserved": 1,
+      "strokeWeightChange": 0,
+      "artefacts": 0,
+      "faintDetailKept": 1
+    },
+    "attempts": [
+      {
+        "id": "preserve",
+        "label": "Preserve (at most a gentle tone adjustment)",
+        "chosen": true,
+        "pass": true,
+        "quality": 0.895,
+        "textPreserved": 1,
+        "strokeWeightChange": 0,
+        "artefacts": 0,
+        "reasons": [],
+        "ms": 37
+      },
+      {
+        "id": "conservative",
+        "label": "Conservative (original tones, gentle stretch)",
+        "chosen": false,
+        "pass": true,
+        "quality": 0.925,
+        "textPreserved": 1,
+        "strokeWeightChange": 0,
+        "artefacts": 0,
+        "reasons": [],
+        "ms": 44
+      }
+    ],
+    "ms": 893,
+    "size": "1749×2481"
+  },
+  {
+    "type": "grayscale",
+    "expected": "grayscale",
+    "category": "grayscale",
+    "label": "Grayscale Optimization",
+    "candidate": "Adaptive black & white",
+    "fallback": false,
+    "fBefore": 0.9840423051912199,
+    "fAfter": 0.9949003568009747,
+    "weight": 1.005310131631432,
+    "meanChange": 60.12819071599387,
+    "reasons": [
+      "Grayscale page with grey paper (196/255) and ink at 71/255."
+    ],
+    "quality": {
+      "readabilityBefore": 0.436,
+      "readabilityAfter": 0.976,
+      "contrastBefore": 0.436,
+      "contrastAfter": 0.976,
+      "textPreserved": 1,
+      "strokeWeightChange": 0,
+      "artefacts": 0,
+      "faintDetailKept": 1
+    },
+    "attempts": [
+      {
+        "id": "grayscale-clean",
+        "label": "Background normalisation + levels",
+        "chosen": false,
+        "pass": true,
+        "quality": 0.874,
+        "textPreserved": 0.999,
+        "strokeWeightChange": -0.001,
+        "artefacts": 0,
+        "reasons": [],
+        "ms": 104
+      },
+      {
+        "id": "grayscale-bw",
+        "label": "Adaptive black & white",
+        "chosen": true,
+        "pass": true,
+        "quality": 0.976,
+        "textPreserved": 1,
+        "strokeWeightChange": 0,
+        "artefacts": 0,
+        "reasons": [],
+        "ms": 86
+      },
+      {
+        "id": "conservative",
+        "label": "Conservative (original tones, gentle stretch)",
+        "chosen": false,
+        "pass": true,
+        "quality": 0.847,
+        "textPreserved": 1,
+        "strokeWeightChange": 0.011,
+        "artefacts": 0,
+        "reasons": [],
+        "ms": 42
+      }
+    ],
+    "ms": 707,
+    "size": "1749×2481"
+  },
+  {
+    "type": "pale",
+    "expected": "faded",
+    "category": "faded",
+    "label": "Faded Text Enhancement",
+    "candidate": "Local contrast restoration + adaptive black & white",
+    "fallback": false,
+    "fBefore": 0.9947148845449508,
+    "fAfter": 0.9956288054481411,
+    "weight": 0.9972925807738333,
+    "meanChange": 17.07236587545045,
+    "reasons": [
+      "Text is faint: ink is only 29% darker than the paper."
+    ],
+    "quality": {
+      "readabilityBefore": 0.254,
+      "readabilityAfter": 0.985,
+      "contrastBefore": 0.254,
+      "contrastAfter": 0.985,
+      "textPreserved": 1,
+      "strokeWeightChange": 0,
+      "artefacts": 0,
+      "faintDetailKept": 1
+    },
+    "attempts": [
+      {
+        "id": "faded-bw",
+        "label": "Local contrast restoration + adaptive black & white",
+        "chosen": true,
+        "pass": true,
+        "quality": 0.985,
+        "textPreserved": 1,
+        "strokeWeightChange": 0,
+        "artefacts": 0,
+        "reasons": [],
+        "ms": 124
+      },
+      {
+        "id": "faded-gray",
+        "label": "Local contrast restoration (grayscale)",
+        "chosen": false,
+        "pass": true,
+        "quality": 0.912,
+        "textPreserved": 1,
+        "strokeWeightChange": 0,
+        "artefacts": 0,
+        "reasons": [],
+        "ms": 66
+      },
+      {
+        "id": "faded-mild",
+        "label": "Background normalisation + levels",
+        "chosen": false,
+        "pass": true,
+        "quality": 0.884,
+        "textPreserved": 0.99,
+        "strokeWeightChange": -0.01,
+        "artefacts": 0,
+        "reasons": [],
+        "ms": 39
+      },
+      {
+        "id": "conservative",
+        "label": "Conservative (original tones, gentle stretch)",
+        "chosen": false,
+        "pass": true,
+        "quality": 0.855,
+        "textPreserved": 1,
+        "strokeWeightChange": 0.01,
+        "artefacts": 0,
+        "reasons": [],
+        "ms": 38
+      }
+    ],
+    "ms": 772,
+    "size": "1749×2481"
+  },
+  {
+    "type": "faded-partial",
+    "expected": "faded",
+    "category": "faded",
+    "label": "Faded Text Enhancement",
+    "candidate": "Local contrast restoration + adaptive black & white",
+    "fallback": false,
+    "fBefore": 0.9165914794971908,
+    "fAfter": 0.9957289357744639,
+    "weight": 0.9997556840845632,
+    "meanChange": 20.414997088219238,
+    "reasons": [
+      "Text is faint in parts of the page (faintest region: ink only 21% darker than paper)."
+    ],
+    "quality": {
+      "readabilityBefore": 0.435,
+      "readabilityAfter": 0.981,
+      "contrastBefore": 0.435,
+      "contrastAfter": 0.981,
+      "textPreserved": 0.995,
+      "strokeWeightChange": -0.005,
+      "artefacts": 0,
+      "faintDetailKept": 1
+    },
+    "attempts": [
+      {
+        "id": "faded-bw",
+        "label": "Local contrast restoration + adaptive black & white",
+        "chosen": true,
+        "pass": true,
+        "quality": 0.967,
+        "textPreserved": 0.995,
+        "strokeWeightChange": -0.005,
+        "artefacts": 0,
+        "reasons": [],
+        "ms": 140
+      },
+      {
+        "id": "faded-gray",
+        "label": "Local contrast restoration (grayscale)",
+        "chosen": false,
+        "pass": true,
+        "quality": 0.863,
+        "textPreserved": 0.992,
+        "strokeWeightChange": -0.008,
+        "artefacts": 0,
+        "reasons": [],
+        "ms": 65
+      },
+      {
+        "id": "faded-mild",
+        "label": "Background normalisation + levels",
+        "chosen": false,
+        "pass": false,
+        "quality": 0.444,
+        "textPreserved": 0.87,
+        "strokeWeightChange": -0.112,
+        "artefacts": 0,
+        "reasons": [
+          "13% of text pixels would be lost"
+        ],
+        "ms": 36
+      },
+      {
+        "id": "conservative",
+        "label": "Conservative (original tones, gentle stretch)",
+        "chosen": false,
+        "pass": false,
+        "quality": 0.454,
+        "textPreserved": 0.878,
+        "strokeWeightChange": -0.102,
+        "artefacts": 0,
+        "reasons": [
+          "12% of text pixels would be lost"
+        ],
+        "ms": 43
+      }
+    ],
+    "ms": 789,
+    "size": "1749×2481"
+  },
+  {
+    "type": "yellow-aged",
+    "expected": "aged",
+    "category": "aged",
+    "label": "Aged Paper Correction",
+    "candidate": "Colour-neutral grey + paper whitening + adaptive black & white",
+    "fallback": false,
+    "fBefore": 0.9939727931685035,
+    "fAfter": 0.9939255281663929,
+    "weight": 1.0093637814120462,
+    "meanChange": 59.45556544201339,
+    "reasons": [
+      "Paper is discoloured (yellowness 65.7, saturation 35%).",
+      "Mild shading (8%) corrected."
+    ],
+    "quality": {
+      "readabilityBefore": 0.464,
+      "readabilityAfter": 0.94,
+      "contrastBefore": 0.464,
+      "contrastAfter": 0.94,
+      "textPreserved": 0.952,
+      "strokeWeightChange": -0.043,
+      "artefacts": 0,
+      "faintDetailKept": 1
+    },
+    "attempts": [
+      {
+        "id": "aged-bw",
+        "label": "Colour-neutral grey + paper whitening + adaptive black & white",
+        "chosen": true,
+        "pass": true,
+        "quality": 0.83,
+        "textPreserved": 0.952,
+        "strokeWeightChange": -0.043,
+        "artefacts": 0,
+        "reasons": [],
+        "ms": 200
+      },
+      {
+        "id": "aged-gray",
+        "label": "Colour-neutral grey + paper whitening",
+        "chosen": false,
+        "pass": true,
+        "quality": 0.763,
+        "textPreserved": 0.946,
+        "strokeWeightChange": -0.054,
+        "artefacts": 0,
+        "reasons": [],
+        "ms": 53
+      },
+      {
+        "id": "aged-luma",
+        "label": "Paper whitening (luma)",
+        "chosen": false,
+        "pass": true,
+        "quality": 0.759,
+        "textPreserved": 0.945,
+        "strokeWeightChange": -0.055,
+        "artefacts": 0,
+        "reasons": [],
+        "ms": 88
+      },
+      {
+        "id": "conservative",
+        "label": "Conservative (original tones, gentle stretch)",
+        "chosen": false,
+        "pass": true,
+        "quality": 0.715,
+        "textPreserved": 0.951,
+        "strokeWeightChange": -0.046,
+        "artefacts": 0,
+        "reasons": [],
+        "ms": 46
+      }
+    ],
+    "ms": 843,
+    "size": "1749×2481"
+  },
+  {
+    "type": "uneven",
+    "expected": "illumination",
+    "category": "illumination",
+    "label": "Uneven Illumination Correction",
+    "candidate": "Illumination correction + adaptive black & white",
+    "fallback": false,
+    "fBefore": 0.3375666620941891,
+    "fAfter": 0.9976131869554071,
+    "weight": 1.0033456322297567,
+    "meanChange": 57.153380442650594,
+    "reasons": [
+      "Paper brightness varies from 124 to 235 across the page (47% variation)."
+    ],
+    "quality": {
+      "readabilityBefore": 0.355,
+      "readabilityAfter": 0.984,
+      "contrastBefore": 0.676,
+      "contrastAfter": 0.984,
+      "textPreserved": 1,
+      "strokeWeightChange": 0.001,
+      "artefacts": 0,
+      "faintDetailKept": 1
+    },
+    "attempts": [
+      {
+        "id": "illumination-bw",
+        "label": "Illumination correction + adaptive black & white",
+        "chosen": true,
+        "pass": true,
+        "quality": 0.984,
+        "textPreserved": 1,
+        "strokeWeightChange": 0.001,
+        "artefacts": 0,
+        "reasons": [],
+        "ms": 129
+      },
+      {
+        "id": "illumination-gray",
+        "label": "Illumination correction (grayscale)",
+        "chosen": false,
+        "pass": true,
+        "quality": 0.924,
+        "textPreserved": 0.995,
+        "strokeWeightChange": -0.005,
+        "artefacts": 0,
+        "reasons": [],
+        "ms": 45
+      },
+      {
+        "id": "illumination-mild",
+        "label": "Gentle illumination correction",
+        "chosen": false,
+        "pass": true,
+        "quality": 0.924,
+        "textPreserved": 0.995,
+        "strokeWeightChange": -0.005,
+        "artefacts": 0,
+        "reasons": [],
+        "ms": 83
+      },
+      {
+        "id": "conservative",
+        "label": "Conservative (original tones, gentle stretch)",
+        "chosen": false,
+        "pass": false,
+        "quality": 0.117,
+        "textPreserved": 0.995,
+        "strokeWeightChange": 1.131,
+        "artefacts": 0.102,
+        "reasons": [
+          "strokes would become 113% bolder",
+          "10% of output marks are new artefacts"
+        ],
+        "ms": 48
+      }
+    ],
+    "ms": 753,
+    "size": "1749×2481"
+  },
+  {
+    "type": "dense-small",
+    "expected": "grayscale",
+    "category": "grayscale",
+    "label": "Grayscale Optimization",
+    "candidate": "Background normalisation + levels",
+    "fallback": false,
+    "fBefore": 0.9902545022101163,
+    "fAfter": 0.9958448570762743,
+    "weight": 1.008274022923547,
+    "meanChange": 27.36350339193076,
+    "reasons": [
+      "Grayscale page with grey paper (228/255) and ink at 48/255."
+    ],
+    "quality": {
+      "readabilityBefore": 0.657,
+      "readabilityAfter": 0.902,
+      "contrastBefore": 0.657,
+      "contrastAfter": 0.902,
+      "textPreserved": 0.992,
+      "strokeWeightChange": -0.008,
+      "artefacts": 0,
+      "faintDetailKept": 1
+    },
+    "attempts": [
+      {
+        "id": "grayscale-clean",
+        "label": "Background normalisation + levels",
+        "chosen": true,
+        "pass": true,
+        "quality": 0.884,
+        "textPreserved": 0.992,
+        "strokeWeightChange": -0.008,
+        "artefacts": 0,
+        "reasons": [],
+        "ms": 89
+      },
+      {
+        "id": "grayscale-bw",
+        "label": "Adaptive black & white",
+        "chosen": false,
+        "pass": true,
+        "quality": 0.975,
+        "textPreserved": 1,
+        "strokeWeightChange": 0,
+        "artefacts": 0,
+        "reasons": [],
+        "ms": 58
+      },
+      {
+        "id": "conservative",
+        "label": "Conservative (original tones, gentle stretch)",
+        "chosen": false,
+        "pass": true,
+        "quality": 0.885,
+        "textPreserved": 1,
+        "strokeWeightChange": 0.002,
+        "artefacts": 0,
+        "reasons": [],
+        "ms": 30
+      }
+    ],
+    "ms": 646,
+    "size": "1749×2481"
+  },
+  {
+    "type": "dark",
+    "expected": "exposure",
+    "category": "exposure",
+    "label": "Exposure Correction",
+    "candidate": "Exposure normalisation + levels",
+    "fallback": false,
+    "fBefore": 0.9948758199805763,
+    "fAfter": 0.9961315473312162,
+    "weight": 1.0003689668927005,
+    "meanChange": 123.53994716621625,
+    "reasons": [
+      "Page is under-exposed (paper brightness 126/255)."
+    ],
+    "quality": {
+      "readabilityBefore": 0.368,
+      "readabilityAfter": 0.915,
+      "contrastBefore": 0.368,
+      "contrastAfter": 0.915,
+      "textPreserved": 0.992,
+      "strokeWeightChange": -0.008,
+      "artefacts": 0,
+      "faintDetailKept": 1
+    },
+    "attempts": [
+      {
+        "id": "exposure-gray",
+        "label": "Exposure normalisation + levels",
+        "chosen": true,
+        "pass": true,
+        "quality": 0.897,
+        "textPreserved": 0.992,
+        "strokeWeightChange": -0.008,
+        "artefacts": 0,
+        "reasons": [],
+        "ms": 96
+      },
+      {
+        "id": "exposure-bw",
+        "label": "Exposure normalisation + adaptive black & white",
+        "chosen": false,
+        "pass": true,
+        "quality": 0.984,
+        "textPreserved": 1,
+        "strokeWeightChange": 0.003,
+        "artefacts": 0,
+        "reasons": [],
+        "ms": 68
+      },
+      {
+        "id": "exposure-levels",
+        "label": "Global levels only",
+        "chosen": false,
+        "pass": true,
+        "quality": 0.882,
+        "textPreserved": 1,
+        "strokeWeightChange": 0.003,
+        "artefacts": 0,
+        "reasons": [],
+        "ms": 40
+      },
+      {
+        "id": "conservative",
+        "label": "Conservative (original tones, gentle stretch)",
+        "chosen": false,
+        "pass": true,
+        "quality": 0.867,
+        "textPreserved": 1,
+        "strokeWeightChange": 0.003,
+        "artefacts": 0,
+        "reasons": [],
+        "ms": 40
+      }
+    ],
+    "ms": 840,
+    "size": "1749×2481"
+  },
+  {
+    "type": "low-res",
+    "expected": null,
+    "category": "grayscale",
+    "label": "Grayscale Optimization",
+    "candidate": "Background normalisation + levels",
+    "fallback": false,
+    "fBefore": 0.960779664232192,
+    "fAfter": 0.9695852975663452,
+    "weight": 1.0627375487437682,
+    "meanChange": 25.092725986796392,
+    "reasons": [
+      "Grayscale page with grey paper (230/255) and ink at 58/255.",
+      "Thin strokes (~2px): thresholding kept conservative to protect fine characters.",
+      "Low resolution (583×827): no hard black & white conversion, to avoid jagged edges."
+    ],
+    "quality": {
+      "readabilityBefore": 0.591,
+      "readabilityAfter": 0.831,
+      "contrastBefore": 0.591,
+      "contrastAfter": 0.831,
+      "textPreserved": 1,
+      "strokeWeightChange": 0.009,
+      "artefacts": 0,
+      "faintDetailKept": 1
+    },
+    "attempts": [
+      {
+        "id": "grayscale-clean",
+        "label": "Background normalisation + levels",
+        "chosen": true,
+        "pass": true,
+        "quality": 0.826,
+        "textPreserved": 1,
+        "strokeWeightChange": 0.009,
+        "artefacts": 0,
+        "reasons": [],
+        "ms": 14
+      },
+      {
+        "id": "conservative",
+        "label": "Conservative (original tones, gentle stretch)",
+        "chosen": false,
+        "pass": true,
+        "quality": 0.801,
+        "textPreserved": 1,
+        "strokeWeightChange": 0.019,
+        "artefacts": 0,
+        "reasons": [],
+        "ms": 4
+      }
+    ],
+    "ms": 114,
+    "size": "583×827"
+  }
+]

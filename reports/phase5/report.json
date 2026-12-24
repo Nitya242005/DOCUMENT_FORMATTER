@@ -1,0 +1,905 @@
+[
+  {
+    "kind": "round-purple",
+    "expected": "removed",
+    "stamps": {
+      "enabled": true,
+      "applied": true,
+      "reverted": false,
+      "summary": "1 stamp removed.",
+      "detections": [
+        {
+          "id": "s1294-1981",
+          "kind": "ring",
+          "label": "Circular stamp",
+          "bbox": [
+            1073,
+            1760,
+            1515,
+            2202
+          ],
+          "confidence": "high",
+          "reason": "Two outlines, one inside the other; writing runs around its edge; there is writing inside; its ink has a different colour from the printed text; it is turned about 9° against the page; it stands outside the layout of the page.",
+          "doubt": "",
+          "decision": null,
+          "status": "removed",
+          "outcome": "Removed automatically: the evidence is clear and the checks passed.",
+          "notes": [],
+          "method": "Separated by ink colour",
+          "inkRemoved": 1
+        }
+      ],
+      "removedCount": 1,
+      "reviewCount": 0,
+      "keptCount": 0,
+      "checks": {
+        "dimensionsKept": true,
+        "textPreserved": 1,
+        "readabilityRatio": 1.0000160615277032,
+        "pageInkChanged": 0,
+        "paperShift": 0.1
+      },
+      "ms": 3762
+    },
+    "score": {
+      "marks": 290,
+      "marksKept": 290,
+      "small": 82,
+      "smallKept": 82,
+      "textKept": 1,
+      "stampLeft": 0
+    },
+    "sizeKept": true
+  },
+  {
+    "kind": "round-black",
+    "expected": "removed",
+    "stamps": {
+      "enabled": true,
+      "applied": true,
+      "reverted": false,
+      "summary": "1 stamp removed.",
+      "detections": [
+        {
+          "id": "s1292-1935",
+          "kind": "ring",
+          "label": "Circular stamp",
+          "bbox": [
+            1073,
+            1713,
+            1511,
+            2156
+          ],
+          "confidence": "high",
+          "reason": "Two outlines, one inside the other; writing runs around its edge; there is writing inside; it is turned about 10° against the page; it stands outside the layout of the page.",
+          "doubt": "",
+          "decision": null,
+          "status": "removed",
+          "outcome": "Removed automatically: the evidence is clear and the checks passed.",
+          "notes": [],
+          "method": "Separated by shape",
+          "inkRemoved": 1
+        }
+      ],
+      "removedCount": 1,
+      "reviewCount": 0,
+      "keptCount": 0,
+      "checks": {
+        "dimensionsKept": true,
+        "textPreserved": 1,
+        "readabilityRatio": 1.0000148106866869,
+        "pageInkChanged": 0,
+        "paperShift": 0
+      },
+      "ms": 2590
+    },
+    "score": {
+      "marks": 290,
+      "marksKept": 290,
+      "small": 82,
+      "smallKept": 82,
+      "textKept": 1,
+      "stampLeft": 0
+    },
+    "sizeKept": true
+  },
+  {
+    "kind": "oval-black",
+    "expected": "removed",
+    "stamps": {
+      "enabled": true,
+      "applied": true,
+      "reverted": false,
+      "summary": "1 stamp removed.",
+      "detections": [
+        {
+          "id": "s1224-1931",
+          "kind": "oval",
+          "label": "Oval stamp",
+          "bbox": [
+            991,
+            1753,
+            1457,
+            2109
+          ],
+          "confidence": "high",
+          "reason": "Two outlines, one inside the other; writing runs around its edge; there is writing inside; it is turned about 6° against the page; it stands outside the layout of the page.",
+          "doubt": "",
+          "decision": null,
+          "status": "removed",
+          "outcome": "Removed automatically: the evidence is clear and the checks passed.",
+          "notes": [],
+          "method": "Separated by shape",
+          "inkRemoved": 1
+        }
+      ],
+      "removedCount": 1,
+      "reviewCount": 0,
+      "keptCount": 0,
+      "checks": {
+        "dimensionsKept": true,
+        "textPreserved": 1,
+        "readabilityRatio": 1.0000137825550905,
+        "pageInkChanged": 0,
+        "paperShift": 0
+      },
+      "ms": 2472
+    },
+    "score": {
+      "marks": 290,
+      "marksKept": 290,
+      "small": 82,
+      "smallKept": 82,
+      "textKept": 1,
+      "stampLeft": 0
+    },
+    "sizeKept": true
+  },
+  {
+    "kind": "rectangular",
+    "expected": "removed",
+    "stamps": {
+      "enabled": true,
+      "applied": true,
+      "reverted": false,
+      "summary": "1 stamp removed.",
+      "detections": [
+        {
+          "id": "s524-1984",
+          "kind": "box",
+          "label": "Rectangular stamp",
+          "bbox": [
+            204,
+            1848,
+            844,
+            2120
+          ],
+          "confidence": "high",
+          "reason": "It has a closed frame; there is writing inside; its ink has a different colour from the printed text; it is turned about 6° against the page.",
+          "doubt": "",
+          "decision": null,
+          "status": "removed",
+          "outcome": "Removed automatically: the evidence is clear and the checks passed.",
+          "notes": [],
+          "method": "Separated by ink colour",
+          "inkRemoved": 1
+        }
+      ],
+      "removedCount": 1,
+      "reviewCount": 0,
+      "keptCount": 0,
+      "checks": {
+        "dimensionsKept": true,
+        "textPreserved": 1,
+        "readabilityRatio": 1.0000263691807318,
+        "pageInkChanged": 0,
+        "paperShift": 0.1
+      },
+      "ms": 3493
+    },
+    "score": {
+      "marks": 290,
+      "marksKept": 290,
+      "small": 82,
+      "smallKept": 82,
+      "textKept": 1,
+      "stampLeft": 0
+    },
+    "sizeKept": true
+  },
+  {
+    "kind": "date-box",
+    "expected": "removed",
+    "stamps": {
+      "enabled": true,
+      "applied": true,
+      "reverted": false,
+      "summary": "1 stamp removed.",
+      "detections": [
+        {
+          "id": "s1224-2034",
+          "kind": "box",
+          "label": "Rectangular stamp",
+          "bbox": [
+            989,
+            1886,
+            1458,
+            2181
+          ],
+          "confidence": "high",
+          "reason": "It has a closed frame; there is writing inside; its ink has a different colour from the printed text; it is turned about 7° against the page.",
+          "doubt": "",
+          "decision": null,
+          "status": "removed",
+          "outcome": "Removed automatically: the evidence is clear and the checks passed.",
+          "notes": [],
+          "method": "Separated by ink colour",
+          "inkRemoved": 1
+        }
+      ],
+      "removedCount": 1,
+      "reviewCount": 0,
+      "keptCount": 0,
+      "checks": {
+        "dimensionsKept": true,
+        "textPreserved": 1,
+        "readabilityRatio": 1.000029982554609,
+        "pageInkChanged": 0,
+        "paperShift": 0
+      },
+      "ms": 2509
+    },
+    "score": {
+      "marks": 290,
+      "marksKept": 290,
+      "small": 82,
+      "smallKept": 82,
+      "textKept": 1,
+      "stampLeft": 0
+    },
+    "sizeKept": true
+  },
+  {
+    "kind": "faded",
+    "expected": "removed",
+    "stamps": {
+      "enabled": true,
+      "applied": true,
+      "reverted": false,
+      "summary": "1 stamp removed.",
+      "detections": [
+        {
+          "id": "s1223-1986",
+          "kind": "ring",
+          "label": "Faded circular stamp",
+          "bbox": [
+            999,
+            1767,
+            1446,
+            2205
+          ],
+          "confidence": "high",
+          "reason": "Two outlines, one inside the other; writing runs around its edge; there is writing inside; its ink has a different colour from the printed text; it is turned about 8° against the page; it stands outside the layout of the page.",
+          "doubt": "",
+          "decision": null,
+          "status": "removed",
+          "outcome": "Removed automatically: the evidence is clear and the checks passed.",
+          "notes": [],
+          "method": "Separated by ink colour",
+          "inkRemoved": 1
+        }
+      ],
+      "removedCount": 1,
+      "reviewCount": 0,
+      "keptCount": 0,
+      "checks": {
+        "dimensionsKept": true,
+        "textPreserved": 1,
+        "readabilityRatio": 1,
+        "pageInkChanged": 0,
+        "paperShift": 0
+      },
+      "ms": 2994
+    },
+    "score": {
+      "marks": 290,
+      "marksKept": 290,
+      "small": 82,
+      "smallKept": 82,
+      "textKept": 1,
+      "stampLeft": 0
+    },
+    "sizeKept": true
+  },
+  {
+    "kind": "dark",
+    "expected": "removed",
+    "stamps": {
+      "enabled": true,
+      "applied": true,
+      "reverted": false,
+      "summary": "1 stamp removed.",
+      "detections": [
+        {
+          "id": "s1223-1981",
+          "kind": "ring",
+          "label": "Circular stamp",
+          "bbox": [
+            1000,
+            1758,
+            1446,
+            2204
+          ],
+          "confidence": "high",
+          "reason": "Two outlines, one inside the other; writing runs around its edge; there is writing inside; its ink has a different colour from the printed text; it is turned about 8° against the page; it stands outside the layout of the page.",
+          "doubt": "",
+          "decision": null,
+          "status": "removed",
+          "outcome": "Removed automatically: the evidence is clear and the checks passed.",
+          "notes": [],
+          "method": "Separated by ink colour",
+          "inkRemoved": 1
+        }
+      ],
+      "removedCount": 1,
+      "reviewCount": 0,
+      "keptCount": 0,
+      "checks": {
+        "dimensionsKept": true,
+        "textPreserved": 1,
+        "readabilityRatio": 1.000014860152678,
+        "pageInkChanged": 0,
+        "paperShift": 0.1
+      },
+      "ms": 2891
+    },
+    "score": {
+      "marks": 290,
+      "marksKept": 290,
+      "small": 82,
+      "smallKept": 82,
+      "textKept": 1,
+      "stampLeft": 0
+    },
+    "sizeKept": true
+  },
+  {
+    "kind": "multiple",
+    "expected": "removed",
+    "stamps": {
+      "enabled": true,
+      "applied": true,
+      "reverted": false,
+      "summary": "2 stamps removed.",
+      "detections": [
+        {
+          "id": "s1330-2031",
+          "kind": "ring",
+          "label": "Circular stamp",
+          "bbox": [
+            1125,
+            1826,
+            1534,
+            2235
+          ],
+          "confidence": "high",
+          "reason": "Two outlines, one inside the other; writing runs around its edge; there is writing inside; its ink has a different colour from the printed text; it is turned about 12° against the page; it stands outside the layout of the page.",
+          "doubt": "",
+          "decision": null,
+          "status": "removed",
+          "outcome": "Removed automatically: the evidence is clear and the checks passed.",
+          "notes": [],
+          "method": "Separated by ink colour",
+          "inkRemoved": 1
+        },
+        {
+          "id": "s471-1984",
+          "kind": "box",
+          "label": "Rectangular stamp",
+          "bbox": [
+            171,
+            1864,
+            771,
+            2104
+          ],
+          "confidence": "high",
+          "reason": "It has a closed frame; there is writing inside; its ink has a different colour from the printed text; it is turned about 5° against the page.",
+          "doubt": "",
+          "decision": null,
+          "status": "removed",
+          "outcome": "Removed automatically: the evidence is clear and the checks passed.",
+          "notes": [],
+          "method": "Separated by ink colour",
+          "inkRemoved": 1
+        }
+      ],
+      "removedCount": 2,
+      "reviewCount": 0,
+      "keptCount": 0,
+      "checks": {
+        "dimensionsKept": true,
+        "textPreserved": 1,
+        "readabilityRatio": 1.0000420100342389,
+        "pageInkChanged": 0,
+        "paperShift": 0.2
+      },
+      "ms": 2889
+    },
+    "score": {
+      "marks": 290,
+      "marksKept": 290,
+      "small": 82,
+      "smallKept": 82,
+      "textKept": 1,
+      "stampLeft": 0
+    },
+    "sizeKept": true
+  },
+  {
+    "kind": "near-edge",
+    "expected": "removed",
+    "stamps": {
+      "enabled": true,
+      "applied": true,
+      "reverted": false,
+      "summary": "1 stamp removed.",
+      "detections": [
+        {
+          "id": "s1574-1988",
+          "kind": "oval",
+          "label": "Oval stamp",
+          "bbox": [
+            1400,
+            1772,
+            1748,
+            2204
+          ],
+          "confidence": "high",
+          "reason": "Two outlines, one inside the other; writing runs around its edge; there is writing inside; its ink has a different colour from the printed text; it is turned about 9° against the page; it lies over other print; it is cut off by the page edge; it stands outside the layout of the page.",
+          "doubt": "",
+          "decision": null,
+          "status": "removed",
+          "outcome": "Removed automatically: the evidence is clear and the checks passed.",
+          "notes": [],
+          "method": "Separated by ink colour",
+          "inkRemoved": 1
+        }
+      ],
+      "removedCount": 1,
+      "reviewCount": 0,
+      "keptCount": 0,
+      "checks": {
+        "dimensionsKept": true,
+        "textPreserved": 1,
+        "readabilityRatio": 1.000013524431053,
+        "pageInkChanged": 0,
+        "paperShift": 0
+      },
+      "ms": 2440
+    },
+    "score": {
+      "marks": 290,
+      "marksKept": 290,
+      "small": 82,
+      "smallKept": 82,
+      "textKept": 1,
+      "stampLeft": 0
+    },
+    "sizeKept": true
+  },
+  {
+    "kind": "over-text",
+    "expected": "removed",
+    "stamps": {
+      "enabled": true,
+      "applied": true,
+      "reverted": false,
+      "summary": "1 stamp removed.",
+      "detections": [
+        {
+          "id": "s786-794",
+          "kind": "ring",
+          "label": "Circular stamp",
+          "bbox": [
+            529,
+            536,
+            1043,
+            1051
+          ],
+          "confidence": "high",
+          "reason": "Two outlines, one inside the other; writing runs around its edge; there is writing inside; its ink has a different colour from the printed text; it is turned about 9° against the page; it lies over other print.",
+          "doubt": "",
+          "decision": null,
+          "status": "removed",
+          "outcome": "Removed automatically: the evidence is clear and the checks passed.",
+          "notes": [],
+          "method": "Separated by ink colour",
+          "inkRemoved": 0.64
+        }
+      ],
+      "removedCount": 1,
+      "reviewCount": 0,
+      "keptCount": 0,
+      "checks": {
+        "dimensionsKept": true,
+        "textPreserved": 1,
+        "readabilityRatio": 1.0000416991248278,
+        "pageInkChanged": 0,
+        "paperShift": 0.1
+      },
+      "ms": 3068
+    },
+    "score": {
+      "marks": 290,
+      "marksKept": 290,
+      "small": 82,
+      "smallKept": 82,
+      "textKept": 1,
+      "stampLeft": 0
+    },
+    "sizeKept": true
+  },
+  {
+    "kind": "over-punctuation",
+    "expected": "removed",
+    "stamps": {
+      "enabled": true,
+      "applied": true,
+      "reverted": false,
+      "summary": "1 stamp removed.",
+      "detections": [
+        {
+          "id": "s698-396",
+          "kind": "ring",
+          "label": "Circular stamp",
+          "bbox": [
+            464,
+            148,
+            932,
+            643
+          ],
+          "confidence": "high",
+          "reason": "Two outlines, one inside the other; writing runs around its edge; there is writing inside; its ink has a different colour from the printed text; it is turned about 9° against the page; it lies over other print; it stands outside the layout of the page.",
+          "doubt": "",
+          "decision": null,
+          "status": "removed",
+          "outcome": "Removed automatically: the evidence is clear and the checks passed.",
+          "notes": [],
+          "method": "Separated by ink colour",
+          "inkRemoved": 0.68
+        }
+      ],
+      "removedCount": 1,
+      "reviewCount": 0,
+      "keptCount": 0,
+      "checks": {
+        "dimensionsKept": true,
+        "textPreserved": 1,
+        "readabilityRatio": 1.0000364637613564,
+        "pageInkChanged": 0,
+        "paperShift": 0
+      },
+      "ms": 2701
+    },
+    "score": {
+      "marks": 234,
+      "marksKept": 234,
+      "small": 121,
+      "smallKept": 121,
+      "textKept": 1,
+      "stampLeft": 0
+    },
+    "sizeKept": true
+  },
+  {
+    "kind": "over-page-number",
+    "expected": "removed",
+    "stamps": {
+      "enabled": true,
+      "applied": true,
+      "reverted": false,
+      "summary": "1 stamp removed.",
+      "detections": [
+        {
+          "id": "s876-2278",
+          "kind": "ring",
+          "label": "Circular stamp",
+          "bbox": [
+            693,
+            2092,
+            1058,
+            2464
+          ],
+          "confidence": "high",
+          "reason": "Two outlines, one inside the other; writing runs around its edge; there is writing inside; its ink has a different colour from the printed text; it is turned about 9° against the page.",
+          "doubt": "",
+          "decision": null,
+          "status": "removed",
+          "outcome": "Removed automatically: the evidence is clear and the checks passed.",
+          "notes": [],
+          "method": "Separated by ink colour",
+          "inkRemoved": 1
+        }
+      ],
+      "removedCount": 1,
+      "reviewCount": 0,
+      "keptCount": 0,
+      "checks": {
+        "dimensionsKept": true,
+        "textPreserved": 1,
+        "readabilityRatio": 1.0000239929087225,
+        "pageInkChanged": 0,
+        "paperShift": 0
+      },
+      "ms": 2569
+    },
+    "score": {
+      "marks": 290,
+      "marksKept": 290,
+      "small": 82,
+      "smallKept": 82,
+      "textKept": 1,
+      "stampLeft": 0
+    },
+    "sizeKept": true
+  },
+  {
+    "kind": "black-over-page-number",
+    "expected": "untouched",
+    "stamps": {
+      "enabled": true,
+      "applied": false,
+      "reverted": false,
+      "summary": "1 possible stamp waiting for your decision.",
+      "detections": [
+        {
+          "id": "s876-2255",
+          "kind": "ring",
+          "label": "Circular stamp",
+          "bbox": [
+            693,
+            2069,
+            1058,
+            2441
+          ],
+          "confidence": "medium",
+          "reason": "Two outlines, one inside the other; writing runs around its edge; there is writing inside; it is turned about 9° against the page.",
+          "doubt": "It is centred on the page, like a printed emblem; it stands where a page number may be, in the same ink.",
+          "decision": null,
+          "status": "review",
+          "outcome": "Waiting for your decision: nothing was removed.",
+          "notes": [],
+          "method": null,
+          "inkRemoved": null
+        }
+      ],
+      "removedCount": 0,
+      "reviewCount": 1,
+      "keptCount": 0,
+      "checks": null,
+      "ms": 1335
+    },
+    "score": {
+      "marks": 290,
+      "marksKept": 290,
+      "small": 82,
+      "smallKept": 82,
+      "textKept": 1,
+      "stampLeft": 1
+    },
+    "sizeKept": true
+  },
+  {
+    "kind": "black-over-text",
+    "expected": "untouched",
+    "stamps": {
+      "enabled": true,
+      "applied": false,
+      "reverted": false,
+      "summary": "1 possible stamp waiting for your decision.",
+      "detections": [
+        {
+          "id": "s785-791",
+          "kind": "ring",
+          "label": "Circular stamp",
+          "bbox": [
+            526,
+            537,
+            1044,
+            1044
+          ],
+          "confidence": "medium",
+          "reason": "Two outlines, one inside the other; writing runs around its edge; there is writing inside; it lies over other print.",
+          "doubt": "It is centred on the page, like a printed emblem.",
+          "decision": null,
+          "status": "review",
+          "outcome": "Waiting for your decision: nothing was removed.",
+          "notes": [],
+          "method": null,
+          "inkRemoved": null
+        }
+      ],
+      "removedCount": 0,
+      "reviewCount": 1,
+      "keptCount": 0,
+      "checks": null,
+      "ms": 1583
+    },
+    "score": {
+      "marks": 290,
+      "marksKept": 290,
+      "small": 82,
+      "smallKept": 82,
+      "textKept": 1,
+      "stampLeft": 1
+    },
+    "sizeKept": true
+  },
+  {
+    "kind": "colour-logo",
+    "expected": "untouched",
+    "stamps": {
+      "enabled": true,
+      "applied": false,
+      "reverted": false,
+      "summary": "1 possible stamp waiting for your decision.",
+      "detections": [
+        {
+          "id": "s1259-1932",
+          "kind": "ring",
+          "label": "Circular stamp",
+          "bbox": [
+            1054,
+            1727,
+            1463,
+            2136
+          ],
+          "confidence": "medium",
+          "reason": "Two outlines, one inside the other; writing runs around its edge; there is writing inside; its ink has a different colour from the printed text; it stands outside the layout of the page.",
+          "doubt": "It is straight with the page, like a logo printed in colour.",
+          "decision": null,
+          "status": "review",
+          "outcome": "Waiting for your decision: nothing was removed.",
+          "notes": [],
+          "method": null,
+          "inkRemoved": null
+        }
+      ],
+      "removedCount": 0,
+      "reviewCount": 1,
+      "keptCount": 0,
+      "checks": null,
+      "ms": 2057
+    },
+    "score": {
+      "marks": 290,
+      "marksKept": 290,
+      "small": 82,
+      "smallKept": 82,
+      "textKept": 1,
+      "stampLeft": 1
+    },
+    "sizeKept": true
+  },
+  {
+    "kind": "emblem",
+    "expected": "untouched",
+    "stamps": {
+      "enabled": true,
+      "applied": false,
+      "reverted": false,
+      "summary": "1 possible stamp waiting for your decision.",
+      "detections": [
+        {
+          "id": "s876-1787",
+          "kind": "ring",
+          "label": "Circular stamp",
+          "bbox": [
+            693,
+            1604,
+            1058,
+            1969
+          ],
+          "confidence": "medium",
+          "reason": "Two outlines, one inside the other; writing runs around its edge; there is writing inside.",
+          "doubt": "It is centred on the page, like a printed emblem; its ink and direction match the printed text.",
+          "decision": null,
+          "status": "review",
+          "outcome": "Waiting for your decision: nothing was removed.",
+          "notes": [],
+          "method": null,
+          "inkRemoved": null
+        }
+      ],
+      "removedCount": 0,
+      "reviewCount": 1,
+      "keptCount": 0,
+      "checks": null,
+      "ms": 1421
+    },
+    "score": {
+      "marks": 322,
+      "marksKept": 322,
+      "small": 111,
+      "smallKept": 111,
+      "textKept": 1,
+      "stampLeft": 0
+    },
+    "sizeKept": true
+  },
+  {
+    "kind": "round-symbols",
+    "expected": "untouched",
+    "stamps": {
+      "enabled": true,
+      "applied": false,
+      "reverted": false,
+      "summary": "No stamp was found on this page.",
+      "detections": [],
+      "removedCount": 0,
+      "reviewCount": 0,
+      "keptCount": 0,
+      "checks": null,
+      "ms": 1344
+    },
+    "score": {
+      "marks": 297,
+      "marksKept": 297,
+      "small": 82,
+      "smallKept": 82,
+      "textKept": 1,
+      "stampLeft": 0
+    },
+    "sizeKept": true
+  },
+  {
+    "kind": "printed-box",
+    "expected": "untouched",
+    "stamps": {
+      "enabled": true,
+      "applied": false,
+      "reverted": false,
+      "summary": "No stamp was found on this page.",
+      "detections": [],
+      "removedCount": 0,
+      "reviewCount": 0,
+      "keptCount": 0,
+      "checks": null,
+      "ms": 1184
+    },
+    "score": {
+      "marks": 310,
+      "marksKept": 310,
+      "small": 86,
+      "smallKept": 86,
+      "textKept": 1,
+      "stampLeft": 0
+    },
+    "sizeKept": true
+  },
+  {
+    "kind": "no-stamp",
+    "expected": "untouched",
+    "stamps": {
+      "enabled": true,
+      "applied": false,
+      "reverted": false,
+      "summary": "No stamp was found on this page.",
+      "detections": [],
+      "removedCount": 0,
+      "reviewCount": 0,
+      "keptCount": 0,
+      "checks": null,
+      "ms": 898
+    },
+    "score": {
+      "marks": 290,
+      "marksKept": 290,
+      "small": 82,
+      "smallKept": 82,
+      "textKept": 1,
+      "stampLeft": 0
+    },
+    "sizeKept": true
+  }
+]
