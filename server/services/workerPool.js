@@ -1,4 +1,12 @@
 import { Worker } from 'node:worker_threads';
+import { AsyncLocalStorage } from 'node:async_hooks';
+
+/**
+ * Priority of the work started inside `taskPriority.run(level, fn)`: higher first, then in the
+ * order it was asked for. A PDF or images processed on their own (1, the default) go ahead of
+ * the PDFs of a bulk upload (0), so they start at once; the bulk upload goes on as workers free up.
+ */
+export const taskPriority = new AsyncLocalStorage();
 
 /**
  * Minimal worker-thread pool. Each page is processed on its own thread so
@@ -20,7 +28,11 @@ export class WorkerPool {
   run(task) {
     if (this.closed) return Promise.reject(new Error('Worker pool is closed.'));
     return new Promise((resolve, reject) => {
-      this.queue.push({ id: this.nextId++, task, resolve, reject });
+      const priority = taskPriority.getStore() ?? 1;
+      const at = this.queue.findIndex((q) => q.priority < priority);
+      const job = { id: this.nextId++, task, priority, resolve, reject };
+      if (at < 0) this.queue.push(job);
+      else this.queue.splice(at, 0, job);
       this.pump();
     });
   }

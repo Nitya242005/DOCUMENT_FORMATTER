@@ -10,6 +10,41 @@ import {
 import { layoutPage, prepareImageForPdf } from './imagesToPdf.js';
 import { sheetOf } from '../../watermark/pages.js';
 import { greyOf } from '../../compression/encode.js';
+import { replaceImage } from '../../compression/images.js';
+import { config } from '../../config.js';
+import { getEnhancerPool } from '../../services/enhancer.js';
+
+/** Marks an image whose lossless form was already searched in full: compression does not redo it. */
+export const FULL_LOSSLESS = 'CICTLossless';
+
+/**
+ * The enhanced pages in their smallest lossless form, made on the workers a few pages ahead of
+ * the one being added (so memory stays bounded and the main thread only writes). Pixels are
+ * exactly those of the page; see encodePage.
+ */
+function pageEncoder(paths, full) {
+  const pool = getEnhancerPool();
+  const pending = new Map();
+  const ahead = Math.max(2, 2 * pool.size);
+  let next = 0;
+  return async (i) => {
+    for (; next < paths.length && next <= i + ahead; next += 1) {
+      if (paths[next]) pending.set(next, pool.run({ kind: 'encode-page', path: paths[next], full }).catch((error) => ({ error })));
+    }
+    const result = await pending.get(i);
+    pending.delete(i);
+    return result;
+  };
+}
+
+async function embedEncoded(doc, result, filePath, index) {
+  if (!result || result.error) return embedRaster(doc, filePath); // the plain lossless form, as before
+  const { encoded, width, height, full } = result;
+  const placeholder = PDFRawStream.of(doc.context.obj({ Type: 'XObject', Subtype: 'Image', Width: width, Height: height, ...(full ? { [FULL_LOSSLESS]: 'Full', CICTPage: index } : {}) }), new Uint8Array(0));
+  const ref = doc.context.register(placeholder);
+  replaceImage(doc.context, ref, placeholder, encoded);
+  return { ref, width, height };
+}
 
 const yieldToEventLoop = () => new Promise((resolve) => setImmediate(resolve));
 
@@ -70,6 +105,15 @@ export const assemblePdfStage = {
     };
 
     const pages = ctx.enhancedPages;
+    const rasterOf = (record) => {
+      const isPdfSource = record.source.type === 'pdf';
+      const useOriginal = record.output.format === 'pdf-page' || (isPdfSource && record.strategy?.id === 'original');
+      return !useOriginal && (record.output.format === 'gray-png' || (isPdfSource && record.output.format === 'png')) ? record.output.path : null;
+    };
+    const paths = pages.map(rasterOf);
+    // The long lossless search only pays when the PDF is likely to need compression anyway.
+    const pngBytes = (await Promise.all(paths.map((p) => (p ? fs.stat(p).then((s) => s.size, () => 0) : 0)))).reduce((a, b) => a + b, 0);
+    const encodeAt = pageEncoder(paths, pngBytes > 0.8 * config.compression.targetBytes);
     for (let i = 0; i < pages.length; i += 1) {
       ctx.throwIfCancelled();
       const record = pages[i];
@@ -89,7 +133,7 @@ export const assemblePdfStage = {
           doc.addPage(copied);
         }
       } else if (record.output.format === 'gray-png' || (isPdfSource && record.output.format === 'png')) {
-        const image = await embedRaster(doc, record.output.path);
+        const image = await embedEncoded(doc, await encodeAt(i), record.output.path, i);
         const g = sheetOf(record, image.width, image.height, ctx.options.pageSize);
         const page = doc.addPage([g.pageWidth, g.pageHeight]);
         drawXObject(page, image.ref, { x: g.x, y: g.y, width: g.drawWidth, height: g.drawHeight });

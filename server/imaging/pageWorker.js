@@ -2,13 +2,14 @@ import { parentPort } from 'node:worker_threads';
 import sharp from 'sharp';
 import { enhancePage } from './enhance/enhancePage.js';
 import { findWatermarks, pdfFreeSpace } from '../watermark/pdfTasks.js';
-import { comparePdfs, losslessImage, pdfPagePicture, smallerImage } from '../compression/tasks.js';
+import { comparePdfs, encodePage, losslessImage, pdfPagePicture, smallerImage } from '../compression/tasks.js';
 import { checkPdf } from '../website/pdfCheck.js';
 
 const KINDS = {
   'pdf-free-space': pdfFreeSpace,
   'find-watermarks': findWatermarks,
   'lossless-image': losslessImage,
+  'encode-page': encodePage,
   'smaller-image': smallerImage,
   'compare-pdfs': comparePdfs,
   'pdf-page-picture': pdfPagePicture,

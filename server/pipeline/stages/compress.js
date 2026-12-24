@@ -5,6 +5,8 @@ import { PDFDocument } from 'pdf-lib';
 import { config } from '../../config.js';
 import { getEnhancerPool } from '../../services/enhancer.js';
 import { describeImage, replaceImage } from '../../compression/images.js';
+import { PDFName, PDFNumber } from 'pdf-lib';
+const numberOf = (v) => (v instanceof PDFNumber ? v.asNumber() : null);
 import { dropRedundant, packStreams, pageImages, shareImages } from '../../compression/document.js';
 
 /**
@@ -51,7 +53,7 @@ function listImages(doc) {
     const image = describeImage(stream);
     const stored = image.names.map((n) => NAMES[n] ?? n).join(' + ') || 'Uncompressed';
     const item = {
-      ref, stream, image, stored, pages: onPages, size: stream.contents.length, refused: null, used: null, lossy: Boolean(image.filter) && image.lossy && !masks.has(ref),
+      ref, stream, image, stored, pages: onPages, size: stream.contents.length, refused: null, used: null, lossy: Boolean(image.filter) && image.lossy && !masks.has(ref), mask: masks.has(ref),
       original: { size: stream.contents.length, method: `${stored}, unchanged`, lossless: true, bits: image.bits, channels: image.space === 'gray' ? 1 : image.channels },
     };
     item.now = item.original;
@@ -189,7 +191,16 @@ async function compress(ctx, { source, before, target, written }) {
   // --- 1. Everything that costs no quality ---------------------------------------------
   // Each image goes to a worker as a copy of its own bytes: a view into the file would send the
   // whole file with every image.
-  const readable = images.filter((i) => i.image.filter || i.image.recode);
+  // Pages this application stored in the smallest lossless form already (FULL_LOSSLESS, see
+  // assemblePdf) are not decoded and searched again.
+  const searched = (i) => i.stream.dict.get(PDFName.of('CICTLossless'))?.toString() === '/Full';
+  const readable = images.filter((i) => (i.image.filter || i.image.recode) && !searched(i));
+  // Their checked losses are made from the enhanced page itself (it may be stored as a palette).
+  for (const item of images) {
+    const at = searched(item) ? numberOf(item.stream.dict.get(PDFName.of('CICTPage'))) : null;
+    const png = Number.isInteger(at) ? ctx.enhancedPages?.[at]?.output?.path : null;
+    if (png && !item.mask && item.image.bits === 8) Object.assign(item, { png, lossy: true });
+  }
   let done = 0;
   await inParallel(ctx, readable, async (item) => {
     try {
@@ -225,7 +236,7 @@ async function compress(ctx, { source, before, target, written }) {
   const attempt = async (item, level) => {
     const results = known.get(level);
     if (!results.has(item)) {
-      results.set(item, await pool.run({ kind: 'smaller-image', bytes: ownCopy(item.stream.contents), image: item.image, level })
+      results.set(item, await pool.run(item.png ? { kind: 'smaller-image', png: item.png, level } : { kind: 'smaller-image', bytes: ownCopy(item.stream.contents), image: item.image, level })
         .catch(() => ({ encoded: null, reasons: ['the image could not be read'] })));
     }
     return results.get(item);

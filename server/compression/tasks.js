@@ -1,3 +1,4 @@
+import zlib from 'node:zlib';
 import sharp from 'sharp';
 import { closeCachedDocument, openDocument, renderPdfPage } from '../imaging/pdfRenderer.js';
 import { encodeBits, encodeJpeg, encodeLossless, greyOf, recodeJpeg, reduceTones, roughFlateSize } from './encode.js';
@@ -64,14 +65,51 @@ export async function losslessImage({ bytes, image }) {
 }
 
 /**
+ * One enhanced page (a lossless PNG) in the smallest lossless form, for the finished PDF: black
+ * and white as JBIG2 or CCITT G4, few tones as a palette, grey or colour as Flate with the best
+ * row filter. `full`: also the long search (used when the PDF is likely to stay above 50 MB).
+ * The result is decoded again and must return every pixel; otherwise plain Flate is used.
+ * Resolves with { encoded, width, height }.
+ */
+export async function encodePage({ path, full = false }) {
+  const { data, info } = await sharp(path, { limitInputPixels: false }).flatten({ background: '#ffffff' }).raw().toBuffer({ resolveWithObject: true });
+  const { width, height } = info;
+  if (info.channels !== 1 && info.channels !== 3) throw new Error(`Unexpected channel count ${info.channels}`);
+  const grey = info.channels === 3 ? greyOf(data) : null;
+  const samples = grey ?? data;
+  const shape = { width, height, channels: grey ? 1 : info.channels };
+  const simple = () => ({ data: zlib.deflateSync(samples, { level: 6 }), filter: 'flate', bits: 8, space: shape.channels === 1 ? 'gray' : 'rgb', method: 'Flate' });
+  let encoded;
+  try {
+    encoded = await encodeLossless(samples, shape, { quick: !full });
+    // A palette cannot be given checked losses later; it is used only with the full search, where
+    // compression takes its losses from the page itself (see smallerImage).
+    if (!full && encoded.space === 'palette') encoded = { ...(await encodeLossless(samples, shape, { exact: true, quick: true })), space: shape.channels === 1 ? 'gray' : 'rgb' };
+    if (!(await returnsSame(encoded, samples, { ...shape, bits: 8 }))) encoded = simple();
+  } catch {
+    encoded = simple();
+  }
+  return { encoded: plain(encoded), width, height, full: Boolean(full) };
+}
+
+/**
  * Store one image with a little loss: fewer grey tones and high-quality JPEG are tried, and
  * the smaller one that passes the quality check is taken. Always made from the image as it
  * was before compression, never from an earlier attempt.
  */
-export async function smallerImage({ bytes, image, level }) {
-  let samples = await readSamples(bytes, image);
-  let shape = { width: image.width, height: image.height, channels: image.channels };
-  const keep = image.space === 'keep';
+export async function smallerImage({ bytes, image, level, png = null }) {
+  let samples;
+  let shape;
+  if (png) {
+    // A page this application stored itself: its pixels come from the enhanced page, exactly.
+    const { data, info } = await sharp(png, { limitInputPixels: false }).flatten({ background: '#ffffff' }).raw().toBuffer({ resolveWithObject: true });
+    samples = data;
+    shape = { width: info.width, height: info.height, channels: info.channels };
+  } else {
+    samples = await readSamples(bytes, image);
+    shape = { width: image.width, height: image.height, channels: image.channels };
+  }
+  const keep = !png && image.space === 'keep';
   if (shape.channels === 3 && !keep) {
     const grey = greyOf(samples);
     if (grey) {

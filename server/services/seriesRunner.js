@@ -3,6 +3,7 @@ import os from 'node:os';
 import path from 'node:path';
 import { JOB_STATUS, SERIES_STATUS, createJob, getBatch } from './batchStore.js';
 import { buildJob, executeJob } from './jobRunner.js';
+import { taskPriority } from './workerPool.js';
 import { sha256File } from './fileInspector.js';
 import { writeZip, verifyZip } from '../website/zip.js';
 import { sanitizeFileName } from '../utils/format.js';
@@ -158,10 +159,11 @@ async function processDocument(series, batch, doc, logger, jobsById) {
   doc.phase = 'analyse';
   doc.startedAt = Date.now();
   try {
-    await executeJob(job, batch, logger);
+    // Bulk work comes after work for PDFs and images processed on their own (see taskPriority).
+    await taskPriority.run(0, () => executeJob(job, batch, logger));
     if (job.status === JOB_STATUS.REVIEW && !series.cancelled) {
       doc.phase = 'build';
-      await buildJob(job, batch, logger);
+      await taskPriority.run(0, () => buildJob(job, batch, logger));
       // buildJob leaves a failed build in review, with the reason.
       if (job.status === JOB_STATUS.REVIEW) {
         job.status = JOB_STATUS.FAILED;
